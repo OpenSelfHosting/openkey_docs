@@ -57,3 +57,14 @@ Before each build, `npm run sync:downloads` refreshes `.vitepress/theme/download
 Until a channel is live, the download picker falls back to in-page guide anchors. Releases are public on `OpenSelfHosting/OpenKey`; a token is only needed if you override `OPENKEY_RELEASE_REPO` to a private repo.
 
 Linux release assets now include `.AppImage` and `.rpm` (plus `.deb` / `.tar.gz`). `scripts/sync-download-urls.mjs` matches those names.
+
+---
+
+## Support this project
+
+If this project is useful to you, consider supporting its continued development:
+
+<p align="center">
+  <a href="https://asimawdah.gumroad.com/l/vdyijs"><img src="https://img.shields.io/badge/☕_One--time_support-$5%2B-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="One-time support — $5+" /></a>
+  <a href="https://asimawdah.gumroad.com/l/qfngwe"><img src="https://img.shields.io/badge/♥_Monthly_support-$5%2B-EA4AAA?style=for-the-badge" alt="Monthly support — $5+" /></a>
+</p>
