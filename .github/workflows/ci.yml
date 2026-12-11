@@ -25,3 +25,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: npm run typecheck
       - run: npm run build
+
+  deploy:
+    name: Deploy main to production
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    uses: Arehaa/deploy/.github/workflows/deploy-production.yml@main
+    secrets:
+      AREHAA_DEPLOY_HOST: ${{ secrets.AREHAA_DEPLOY_HOST }}
+      AREHAA_DEPLOY_USER: ${{ secrets.AREHAA_DEPLOY_USER }}
+      AREHAA_DEPLOY_SSH_KEY: ${{ secrets.AREHAA_DEPLOY_SSH_KEY }}
+      AREHAA_DEPLOY_KNOWN_HOSTS: ${{ secrets.AREHAA_DEPLOY_KNOWN_HOSTS }}
