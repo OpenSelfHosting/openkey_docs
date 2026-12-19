@@ -10,7 +10,7 @@ Host name: `com.openselfhosting.openkey`
 
 1. **Standalone vault** — unlock with email + master password; sync ciphertext from your server
 2. **Native bridge** — when the desktop OpenKey app is unlocked, fill and save via native messaging
-3. **Autofill** — overlays, context menu, and keyboard shortcut for logins and payment cards
+3. **Autofill** — focusing a login field opens ranked suggestions (URL, title, notes, tags, typed username). Card fields still use overlays. Context menu and keyboard shortcut remain available
 4. **Save / update** — capture new logins from the page into the vault
 5. **Passkeys** — intercept WebAuthn `create` / `get`; store ES256 credentials (extension unlocked)
 6. **Cards, crypto & secrets** — browse, create, edit, fill/copy; card banks and crypto folders; brands match the app (Visa through Mir / Elo / RuPay / UnionPay / Hipercard). Native-bridge mode writes through the unlocked desktop app.
