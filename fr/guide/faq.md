@@ -8,7 +8,7 @@ Réponses courtes aux questions fréquentes. Contexte plus profond : [Sécurité
 
 **Non.** OpenKey est zero-knowledge : le serveur ne voit jamais le mot de passe principal ni la clé de coffre en clair. Sans le mot de passe (et sans appareil ayant encore une session déverrouillée ou une sauvegarde locale chiffrée que vous pouvez déverrouiller), le ciphertext est irrécupérable.
 
-Conservez un mot de passe principal fort et unique et au moins une sauvegarde locale chiffrée **Pro** (`.okbak`) ou un export hors ligne.
+Conservez un mot de passe principal fort et unique et au moins une sauvegarde locale chiffrée (`.okbak`) ou un export hors ligne.
 
 ### L’admin du serveur peut-il réinitialiser mon mot de passe ?
 
@@ -45,7 +45,7 @@ Les clients appellent `POST /auth/delete` authentifié après avoir re-prouvé l
 
 ### Qu’est-ce qui est gratuit vs Pro ?
 
-Voir la matrice dans [Utiliser l’application](./app#gratuit-vs-openkey-pro). En bref : le gratuit inclut le coffre de base + sync serveur avec des plafonds d’éléments ; Pro débloque éléments illimités, export, sauvegardes chiffrées, Nearby, organisations/partage, pièces jointes et icônes personnalisées.
+Voir la matrice dans [Utiliser l’application](./app#gratuit-vs-openkey-pro). En bref : le gratuit inclut le coffre complet, la sync serveur, l’export et les sauvegardes chiffrées ; Pro débloque Nearby, organisations/partage, pièces jointes et icônes personnalisées.
 
 ### Nearby ne trouve pas l’autre appareil (Pro)
 
@@ -74,7 +74,7 @@ Activez OpenKey comme fournisseur système de mots de passe et passkeys sous **R
 
 ### L’import a fonctionné mais l’export est verrouillé
 
-**L’import est gratuit ; l’export nécessite Pro** (idem pour les sauvegardes chiffrées `.okbak`). Guide : [Import et export](./import-export).
+**L’import, l’export et les sauvegardes chiffrées `.okbak` sont gratuits.** Guide : [Import et export](./import-export).
 
 ### Comment fonctionnent les pièces jointes ?
 
@@ -140,7 +140,7 @@ Sous **Réglages → Sécurité** — pas de page Autofill séparée. OpenKey n�
 
 ### Nearby est-il une sauvegarde ?
 
-Non. La sync de fusion déplace le ciphertext sur le LAN entre appareils appariés et liés par coffre. Le **clonage de coffre** à la configuration est une copie complète ponctuelle vers un nouvel appareil — utile pour migrer, mais ne remplace pas les sauvegardes Pro `.okbak` hors ligne.
+Non. La sync de fusion déplace le ciphertext sur le LAN entre appareils appariés et liés par coffre. Le **clonage de coffre** à la configuration est une copie complète ponctuelle vers un nouvel appareil — utile pour migrer, mais ne remplace pas les sauvegardes chiffrées `.okbak` hors ligne.
 
 ## Toujours bloqué ?
 

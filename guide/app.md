@@ -35,21 +35,22 @@ Related packages in this project include the [server](./server), [browser extens
 
 ## Free vs OpenKey Pro {#free-vs-openkey-pro}
 
-Core vault features work offline without a subscription. On Android, iOS, macOS, Windows, and Linux, Pro raises limits and unlocks extras. On platforms **without** store IAP (typically Windows/Linux), a paired Nearby peer can share a **LAN Pro** attestation — convenience only, not a cryptographic proof of purchase (store-IAP platforms ignore LAN Pro).
+Core vault features work offline without a subscription. On Android, iOS, macOS, Windows, and Linux, Pro unlocks Nearby, sharing, attachments, and a custom icon. After the vault is in use, a 14-day Pro trial can be started in Settings. On platforms **without** store IAP (typically Windows/Linux), a paired Nearby peer can share a **LAN Pro** attestation — convenience only, not a cryptographic proof of purchase (store-IAP platforms ignore LAN Pro).
 
 | | Free | Pro |
 |--|------|-----|
-| Login entries | Up to **50** | Unlimited |
-| Collections (folders) | Up to **3** | Unlimited |
-| Payment cards | Up to **3** | Unlimited |
-| Crypto wallets | Up to **3** | Unlimited |
-| Developer secrets | Up to **3** | Unlimited |
+| Login entries | Unlimited | Unlimited |
+| Collections (folders) | Unlimited | Unlimited |
+| Payment cards | Unlimited | Unlimited |
+| Crypto wallets | Unlimited | Unlimited |
+| Developer secrets | Unlimited | Unlimited |
 | Self-hosted server sync | Yes | Yes |
 | Autofill / passkeys (system) | Yes | Yes |
 | Browser extension bridge | Yes | Yes |
 | Import from other managers | Yes | Yes |
-| **Export** (OpenKey / Bitwarden / CSV / KeePass / …) | — | Yes |
-| **Encrypted local backup** (`.okbak`) | — | Yes |
+| **Export** (OpenKey / Bitwarden / CSV / KeePass / …) | Yes | Yes |
+| **Encrypted local backup** (`.okbak`) | Yes | Yes |
+| Trash | Yes | Yes |
 | **Nearby LAN vault sync** | — | Yes |
 | **Organizations & sharing** | — | Yes |
 | **Attachments** on entries | — | Yes |
@@ -67,7 +68,7 @@ On a new install the app shows a **chooser** with four paths:
 | **Create a vault** | Fresh start — pick a strong master password (12+ characters with mixed types recommended) |
 | **Sign in** | You already have an account on a [self-hosted server](./server) |
 | **Nearby device** | Copy an existing vault over Wi‑Fi from another unlocked OpenKey device (**Pro**) — [Nearby → Copy vault at setup](./nearby#copy-vault-at-setup-vault-clone) |
-| **Restore backup** | Restore a Pro encrypted `.okbak` (same master password as the backup) |
+| **Restore backup** | Restore an encrypted `.okbak` (same master password as the backup) |
 
 Acknowledge the vault notices: there is **no recovery** if you forget the master password; data is encrypted on device; backups matter. After setup, unlock with the master password whenever you open the app. The master password never leaves the device in plaintext.
 
@@ -110,7 +111,7 @@ Settings uses three sections: **Account**, **Tools**, and **Help**.
 | **Security** | Auto-lock, biometric unlock, **system Autofill** / passkeys (not a separate Autofill page), screenshot protection where supported |
 | **Nearby devices** | LAN vault sync (Pro) — its own row, not under Data |
 | **Password generator** | Default generation options |
-| **Data & sharing** | Import/export, Pro `.okbak` backup/restore, browser extension, Termux/CLI, self-hosted server, **reset local vault** |
+| **Data & sharing** | Import/export, encrypted `.okbak` backup/restore, browser extension, Termux/CLI, self-hosted server, **reset local vault** |
 | **Help** | In-app FAQ and About |
 
 **Android Autofill extras** (shown when Autofill is on): inline suggestions vs popup, and require biometrics before fill.
@@ -147,8 +148,8 @@ LAN sync moves **ciphertext only** (same LWW-by-revision model as the server). M
 
 Full walkthrough: [Import & export](./import-export).
 
-- **Import / export:** move passwords in or out (Bitwarden JSON, Chrome CSV, LastPass CSV, KeePass `.kdbx`, 1Password CSV, OpenKey JSON). **Export requires Pro.** Export decrypts on device — treat the file as sensitive.
-- **Local backup / restore:** encrypted device backups (`.okbak`) — **Pro**. You can restore on first run or later under Backup & Restore.
+- **Import / export:** move passwords in or out (Bitwarden JSON, Chrome CSV, LastPass CSV, KeePass `.kdbx`, 1Password CSV, OpenKey JSON). Export is free. Export decrypts on device — treat the file as sensitive.
+- **Local backup / restore:** encrypted device backups (`.okbak`). You can restore on first run or later under Backup & Restore.
 - **Reset local vault:** **Settings → Data → Reset local vault** wipes this device’s vault (not the server). Prefer a backup first.
 - Prefer offline backups even if you use server sync — a forgotten master password cannot be recovered from the server.
 

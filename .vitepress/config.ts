@@ -12,6 +12,7 @@ type GuideLabels = {
   nearby: string
   extension: string
   cli: string
+  mcp: string
   sharing: string
   importExport: string
   faq: string
@@ -57,6 +58,7 @@ function guideSidebar(prefix: string, labels: GuideLabels): DefaultTheme.Sidebar
         { text: labels.nearby, link: `${p}/guide/nearby` },
         { text: labels.extension, link: `${p}/guide/extension` },
         { text: labels.cli, link: `${p}/guide/cli` },
+        { text: labels.mcp, link: `${p}/guide/mcp` },
         { text: labels.sharing, link: `${p}/guide/sharing` },
         { text: labels.importExport, link: `${p}/guide/import-export` },
         { text: labels.faq, link: `${p}/guide/faq` },
@@ -96,6 +98,7 @@ function nav(prefix: string, labels: GuideLabels): DefaultTheme.NavItem[] {
         { text: labels.nearby, link: `${p}/guide/nearby` },
         { text: labels.extension, link: `${p}/guide/extension` },
         { text: labels.cli, link: `${p}/guide/cli` },
+        { text: labels.mcp, link: `${p}/guide/mcp` },
         { text: labels.sharing, link: `${p}/guide/sharing` },
         { text: labels.importExport, link: `${p}/guide/import-export` },
         { text: labels.faq, link: `${p}/guide/faq` },
@@ -197,6 +200,7 @@ const locales: Record<string, LocaleUi> = {
       nearby: 'Nearby',
       extension: 'Browser extension',
       cli: 'CLI',
+      mcp: 'MCP',
       sharing: 'Sharing & orgs',
       importExport: 'Import & export',
       faq: 'FAQ',
@@ -232,6 +236,7 @@ const locales: Record<string, LocaleUi> = {
       nearby: 'Nearby',
       extension: '浏览器扩展',
       cli: 'CLI',
+      mcp: 'MCP',
       sharing: '共享与组织',
       importExport: '导入与导出',
       faq: '常见问题',
@@ -268,6 +273,7 @@ const locales: Record<string, LocaleUi> = {
       nearby: 'Nearby',
       extension: 'ब्राउज़र एक्सटेंशन',
       cli: 'CLI',
+      mcp: 'MCP',
       sharing: 'शेयरिंग',
       importExport: 'इंपोर्ट/एक्सपोर्ट',
       faq: 'FAQ',
@@ -304,6 +310,7 @@ const locales: Record<string, LocaleUi> = {
       nearby: 'Nearby',
       extension: 'Extensión del navegador',
       cli: 'CLI',
+      mcp: 'MCP',
       sharing: 'Compartir',
       importExport: 'Importar y exportar',
       faq: 'FAQ',
@@ -340,6 +347,7 @@ const locales: Record<string, LocaleUi> = {
       nearby: 'Nearby',
       extension: 'Extension navigateur',
       cli: 'CLI',
+      mcp: 'MCP',
       sharing: 'Partage',
       importExport: 'Import / export',
       faq: 'FAQ',
@@ -377,6 +385,7 @@ const locales: Record<string, LocaleUi> = {
       nearby: 'Nearby',
       extension: 'امتداد المتصفح',
       cli: 'CLI',
+      mcp: 'MCP',
       sharing: 'المشاركة والمنظمات',
       importExport: 'الاستيراد والتصدير',
       faq: 'الأسئلة الشائعة',
@@ -413,6 +422,7 @@ const locales: Record<string, LocaleUi> = {
       nearby: 'Nearby',
       extension: 'ব্রাউজার এক্সটেনশন',
       cli: 'CLI',
+      mcp: 'MCP',
       sharing: 'শেয়ারিং',
       importExport: 'ইমপোর্ট/এক্সপোর্ট',
       faq: 'FAQ',
@@ -449,6 +459,7 @@ const locales: Record<string, LocaleUi> = {
       nearby: 'Nearby',
       extension: 'Extensão do navegador',
       cli: 'CLI',
+      mcp: 'MCP',
       sharing: 'Compartilhamento',
       importExport: 'Importar e exportar',
       faq: 'FAQ',
@@ -485,6 +496,7 @@ const locales: Record<string, LocaleUi> = {
       nearby: 'Nearby',
       extension: 'Расширение браузера',
       cli: 'CLI',
+      mcp: 'MCP',
       sharing: 'Шаринг',
       importExport: 'Импорт и экспорт',
       faq: 'FAQ',
@@ -522,6 +534,7 @@ const locales: Record<string, LocaleUi> = {
       nearby: 'Nearby',
       extension: 'براؤزر ایکسٹینشن',
       cli: 'CLI',
+      mcp: 'MCP',
       sharing: 'شیئرنگ',
       importExport: 'امپورٹ/ایکسپورٹ',
       faq: 'عمومی سوالات',

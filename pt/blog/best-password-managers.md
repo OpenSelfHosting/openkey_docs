@@ -31,7 +31,7 @@ Auto-hospedar não é uma melhoria mágica — é uma troca. Você ganha control
 
 Os níveis grátis são onde os gerenciadores de senhas escondem o imposto de migração. Verifique os limites *específicos*, porque eles variam muito: alguns limitam itens, outros limitam dispositivos, outros limitam o sync, outros desabilitam a exportação por completo — o que significa que você entra, mas não sai.
 
-Um nível grátis que cobre cofre + Autofill + passkeys + sync, com limites de itens, é realmente usável. O [OpenKey Free](/pt/pricing#free-vs-openkey-pro) é um deles: 50 logins, 3 coleções, 3 cartões, 3 carteiras, 3 segredos, com sync de servidor e Autofill incluídos.
+Um nível grátis que cobre cofre + Autofill + passkeys + sync, com limites de itens, é realmente usável. O [OpenKey Free](/pt/pricing#free-vs-openkey-pro) é um deles: logins, coleções, cartões, carteiras e segredos ilimitados, com sync de servidor e Autofill incluídos.
 
 ### 4. O Autofill funciona em todos os lugares onde eu uso?
 

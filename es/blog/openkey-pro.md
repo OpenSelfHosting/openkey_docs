@@ -7,24 +7,24 @@ cover: /blog/covers/openkey-pro.png
 
 # OpenKey Pro — qué desbloquea (y qué no)
 
-El vault básico de OpenKey funciona sin conexión sin suscripción. **Pro** sube los límites y desbloquea extras que importan al sincronizar entre dispositivos, exportar o compartir con un equipo. Esta es la división práctica — y la advertencia de LAN Pro que a menudo confunde.
+El vault básico de OpenKey funciona sin conexión sin suscripción. **Pro** desbloquea Nearby, compartición, adjuntos y un icono personalizado. Esta es la división práctica — y la advertencia de LAN Pro que a menudo confunde.
 
 ## Qué sigue siendo gratis
 
-- Vault cifrado local (con límites freemium — ver abajo)
+- Vault cifrado local con inicios de sesión, colecciones, tarjetas, monederos y secretos ilimitados
+- **Exportar** y copia **`.okbak`** cifrada
+- Papelera / restaurar elementos eliminados
 - [Sync de servidor](/es/guide/server) autoalojado (solo texto cifrado)
 - Autofill del sistema / passkeys donde el SO lo permita
 - Puente de la [extensión del navegador](/es/guide/extension) a la app de escritorio desbloqueada
 - **Importar** desde Bitwarden, CSV del navegador, KeePass y más
 
-Límites del nivel gratis (builds móvil/escritorio que aplican Pro): **50** entradas de inicio de sesión; **3** colecciones, tarjetas de pago, monederos cripto y secretos de desarrollador cada uno.
-
 ## Qué desbloquea Pro
 
 | Capacidad | Notas |
 |------------|--------|
-| Entradas / colecciones / tarjetas / cripto / secretos ilimitados | Elimina los límites gratis |
-| **Exportar** + copia de seguridad **`.okbak`** cifrada | Trata las exportaciones como secretas |
+| Planes familiares | Una suscripción del hogar para las mismas funciones Pro |
+| Prueba de 14 días | Empieza en la app tras autofill, 10 inicios de sesión o una semana de uso |
 | Sync de vault **Nearby** en LAN | Emparejar con QR, vincular vault, enviar entrada — [guía](/es/guide/nearby) |
 | Organizaciones y compartición | Mismo servidor autoalojado |
 | Adjuntos en entradas | ~20 MB cada uno, texto cifrado en el servidor |

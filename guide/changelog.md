@@ -2,6 +2,10 @@
 
 Release notes for OpenKey. Official **app** version is the GitHub Release tag on [OpenSelfHosting/OpenKey](https://github.com/OpenSelfHosting/OpenKey/releases). The app source is public under MIT. Related packages version independently; docs version tracks this site.
 
+## Free vault, Pro for Nearby and sharing
+
+The official app now keeps unlimited vault items, export, encrypted backups, and trash on the free plan. OpenKey Pro unlocks Nearby, sharing, attachments, and a custom icon. A 14-day Pro trial can start after the vault is in use. Family monthly and yearly plans are available when those store products are configured.
+
 ## App source is public
 
 The official Flutter app and protocol specification are now published under the MIT License in [OpenSelfHosting/OpenKey](https://github.com/OpenSelfHosting/OpenKey). See the repository [README](https://github.com/OpenSelfHosting/OpenKey#build-from-source) to build from source; prebuilt official releases remain available on [GitHub Releases](https://github.com/OpenSelfHosting/OpenKey/releases).

@@ -10,6 +10,7 @@ The protocol spec lives in [OpenSelfHosting/OpenKey](https://github.com/OpenSelf
 | `openkey_server` | MIT | FastAPI zero-knowledge sync API + PostgreSQL |
 | `openkey_extension` | MIT | MV3 browser extension (Chrome / Firefox / Edge / Brave / LibreWolf) |
 | `openkey_cli` | MIT | Developer CLI — secrets, password generation, sync; Termux on Android |
+| `openkey_mcp` | MIT | Local MCP server for AI clients — store secrets, never return stored values |
 | `openkey_docs` | MIT | This site — product pages and documentation |
 
 Each package has its own README with setup details. Report security issues to **security@openselfhosting.com** — see [Security](./security#reporting-vulnerabilities).

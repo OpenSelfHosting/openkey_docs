@@ -9,7 +9,7 @@ OpenKey is a **self-hosted, end-to-end encrypted password manager**. Clients enc
 - Local encrypted vault (collections, logins, cards, crypto wallets, developer secrets)
 - Optional sync across devices through your own server **or** Nearby LAN pairing (Pro). A new device can also **copy** a vault over Nearby at setup, restore a `.okbak`, or sign in to your server.
 - Browser extension with autofill, fill shortcut, and passkeys
-- Mobile / desktop app and developer CLI
+- Mobile / desktop app, developer CLI, and MCP for AI clients
 - Organizations, shared collections, and item shares — still ciphertext on the server
 
 ## Zero-knowledge model
@@ -28,6 +28,7 @@ OpenKey is a **self-hosted, end-to-end encrypted password manager**. Clients enc
 | `openkey_server` | MIT | FastAPI zero-knowledge sync API + PostgreSQL |
 | `openkey_extension` | MIT | MV3 browser extension (Chrome / Firefox) |
 | `openkey_cli` | MIT | Developer CLI (secrets, password gen, sync) |
+| `openkey_mcp` | MIT | Local MCP server for AI clients (store secrets, names only) |
 | `openkey_docs` | MIT | Product site and documentation |
 
 Build the app from source using the [repository README](https://github.com/OpenSelfHosting/OpenKey#build-from-source), or get an official build through [Download](./download). For product use, see [Using the app](./app), [Nearby](./nearby), [Browser extension](./extension), [Packages](./packages), [Server setup](./server), [FAQ](./faq), [Changelog](./changelog), and [Quick start](./quick-start).

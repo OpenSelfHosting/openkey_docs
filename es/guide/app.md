@@ -19,11 +19,12 @@ Las funciones básicas del vault funcionan sin conexión y sin suscripción. En 
 
 | | Gratis | Pro |
 |--|------|-----|
-| Entradas de inicio de sesión | Hasta **50** | Ilimitado |
-| Colecciones (carpetas) | Hasta **3** | Ilimitado |
-| Tarjetas / cripto / secretos | Hasta **3** cada uno | Ilimitado |
+| Entradas de inicio de sesión | Ilimitado | Ilimitado |
+| Colecciones (carpetas) | Ilimitado | Ilimitado |
+| Tarjetas / cripto / secretos | Ilimitado cada uno | Ilimitado |
 | Sync de servidor, autocompletado, importar | Sí | Sí |
-| **Exportar**, copia **`.okbak`**, **Nearby**, **orgs/compartir**, **adjuntos**, **icono** | — | Sí |
+| **Exportar**, copia **`.okbak`** | Sí | Sí |
+| **Nearby**, **orgs/compartir**, **adjuntos**, **icono** | — | Sí |
 
 Gestiona la suscripción en **Ajustes → OpenKey Pro** cuando haya facturación de tienda.
 
@@ -50,7 +51,7 @@ En una instalación nueva la app muestra un **selector** con cuatro rutas:
 | **Crear un vault** | Empezar de cero — elige una contraseña maestra fuerte (12+ caracteres con tipos mixtos recomendados) |
 | **Iniciar sesión** | Ya tienes cuenta en un [servidor autoalojado](./server) |
 | **Dispositivo cercano** | Copiar un vault existente por Wi‑Fi desde otro OpenKey desbloqueado (**Pro**) — [Nearby → Copiar vault en la configuración](./nearby#copiar-vault-en-la-configuración-clonación-de-vault) |
-| **Restaurar copia** | Restaurar un `.okbak` Pro cifrado (misma contraseña maestra que la copia) |
+| **Restaurar copia** | Restaurar un `.okbak` cifrado (misma contraseña maestra que la copia) |
 
 Acepta los avisos del vault: **no hay recuperación** si olvidas la contraseña maestra; los datos están cifrados en el dispositivo; las copias importan. Tras la configuración, desbloquea con la contraseña maestra cada vez que abras la app. La contraseña maestra nunca sale del dispositivo en texto plano.
 
@@ -103,7 +104,7 @@ Detalles: [Instalar el servidor](./server).
 ## Importar, exportar y copia de seguridad
 
 - **Importar / exportar:** mueve contraseñas dentro o fuera (Bitwarden JSON, Chrome CSV, 1Password CSV, OpenKey JSON). La exportación descifra en el dispositivo — trata el archivo como sensible.
-- **Copia / restauración local:** copias cifradas del dispositivo (Pro donde se requiera).
+- **Copia / restauración local:** copias cifradas del dispositivo (`.okbak`).
 - Prefiere copias offline aunque uses sync del servidor — una contraseña maestra olvidada no se puede recuperar del servidor.
 
 ## Buenas prácticas

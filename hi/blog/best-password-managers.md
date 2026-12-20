@@ -31,7 +31,7 @@ Self-hosting कोई जादुई upgrade नहीं है — यह �
 
 Free tiers वही जगह हैं जहाँ पासवर्ड मैनेजर migration tax छिपाते हैं। *खास* सीमाएँ देखें, क्योंकि वे बहुत ज़्यादा अलग होती हैं: कुछ items सीमित करती हैं, कुछ devices, कुछ sync, कुछ export ही बंद कर देती हैं — यानी आप अंदर आ सकते हैं, बाहर नहीं।
 
-ऐसा free tier जो vault + autofill + passkeys + sync कवर करे, item limits के साथ, सचमुच उपयोगी है। [OpenKey Free](/hi/pricing#free-vs-openkey-pro) इनमें से एक है: 50 logins, 3 collections, 3 cards, 3 wallets, 3 secrets, और server sync व autofill शामिल।
+ऐसा free tier जो vault + autofill + passkeys + sync कवर करे, item limits के साथ, सचमुच उपयोगी है। [OpenKey Free](/hi/pricing#free-vs-openkey-pro) इनमें से एक है: unlimited logins, collections, cards, wallets, and secrets, और server sync व autofill शामिल।
 
 ### 4. क्या autofill उन सब जगह काम करता है जहाँ मैं इस्तेमाल करता हूँ?
 

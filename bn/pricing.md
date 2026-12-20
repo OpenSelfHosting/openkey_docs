@@ -1,6 +1,6 @@
 # মূল্য নির্ধারণ
 
-**OpenKey** যুক্তিসঙ্গত সীমার সঙ্গে সম্পূর্ণ encrypted ভল্টের জন্য বিনামূল্যে। **OpenKey Pro** সীমা সরিয়ে export, backups, Nearby, sharing, এবং attachments unlock করে।
+**OpenKey** সম্পূর্ণ encrypted ভল্টের জন্য বিনামূল্যে, export ও encrypted backupসহ। **OpenKey Pro** Nearby, sharing, attachments ও custom icon খোলে। ভল্ট ব্যবহার শুরুর পর ১৪ দিনের Pro trial পাওয়া যায়।
 
 OpenKey-এর official app MIT License-এর অধীনে open source; [source code](https://github.com/OpenSelfHosting/OpenKey) দেখুন।
 
@@ -12,9 +12,10 @@ Store prices Apple / Google / Microsoft billing-এ region অনুযায়
 
 | Plan | Billing | Notes |
 |------|---------|--------|
-| **Free** | $0 | Core vault + server sync + autofill + import (item caps সহ) |
+| **Free** | $0 | পুরো vault, server sync, autofill, import, export ও encrypted backup |
 | **Monthly** | Subscription | Auto-renew; store-এ যেকোনো সময় cancel |
 | **Yearly** | Subscription | Auto-renew; সাধারণত best recurring value; যেকোনো সময় cancel |
+| **Family monthly / yearly** | Subscription | Pro sharing ফিচারের জন্য একটি household subscription |
 | **Lifetime** | One-time | সেই store account-এর জন্য permanent Pro unlock |
 
 সঠিক amounts Android, iOS, এবং macOS (ও listed অন্য IAP platforms) পর **Settings → OpenKey Pro**-এ দেখায়।
@@ -23,17 +24,17 @@ Store prices Apple / Google / Microsoft billing-এ region অনুযায়
 
 | | Free | Pro |
 |--|------|-----|
-| Login entries | **50** পর্যন্ত | Unlimited |
-| Collections (folders) | **3** পর্যন্ত | Unlimited |
-| Payment cards | **3** পর্যন্ত | Unlimited |
-| Crypto wallets | **3** পর্যন্ত | Unlimited |
-| Developer secrets | **3** পর্যন্ত | Unlimited |
+| Login entries | সীমাহীন | Unlimited |
+| Collections (folders) | সীমাহীন | Unlimited |
+| Payment cards | সীমাহীন | Unlimited |
+| Crypto wallets | সীমাহীন | Unlimited |
+| Developer secrets | সীমাহীন | Unlimited |
 | Self-hosted server sync | Yes | Yes |
 | Autofill / passkeys (system) | Yes | Yes |
 | Browser extension bridge | Yes | Yes |
 | Import from other managers | Yes | Yes |
-| **Export** | — | Yes |
-| **Encrypted `.okbak` backup** | — | Yes |
+| **Export** | Yes | Yes |
+| **Encrypted `.okbak` backup** | Yes | Yes |
 | **Nearby LAN vault sync** | — | Yes |
 | **Organizations & sharing** | — | Yes |
 | **Attachments** (~20 MB each) | — | Yes |
@@ -69,11 +70,11 @@ Refunds store-এর policies অনুযায়ী। দেখুন [স�
 
 ### Free tier payment ছাড়া usable?
 
-হ্যাঁ — vault, autofill, import, ও self-hosted sync উপরের caps-এর মধ্যে কাজ করে।
+হ্যাঁ — vault, autofill, import, export, encrypted backup ও self-hosted sync ফ্রি।
 
 ### Self-hosted server-এর জন্য Pro লাগে?
 
-না। Server sync Free-তে উপলব্ধ। Pro export, backups, Nearby, orgs/sharing, attachments, ও higher limits যোগ করে।
+না। Server sync Free-তে উপলব্ধ। Pro Nearby, orgs/sharing, attachments ও custom icon যোগ করে।
 
 ### Prices বদলাবে?
 

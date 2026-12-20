@@ -8,7 +8,7 @@ Respostas curtas a perguntas comuns. Contexto mais profundo: [Segurança](./secu
 
 **Não.** O OpenKey é zero-knowledge: o servidor nunca vê a senha mestra nem a chave do cofre em texto claro. Sem a senha (e sem um dispositivo que ainda tenha uma sessão desbloqueada ou um backup local criptografado que você possa desbloquear), o texto cifrado é irrecuperável.
 
-Mantenha uma senha mestra forte e única e pelo menos um backup local criptografado **Pro** (`.okbak`) ou uma exportação offline.
+Mantenha uma senha mestra forte e única e pelo menos um backup local criptografado (`.okbak`) ou uma exportação offline.
 
 ### O administrador do servidor pode redefinir minha senha?
 
@@ -45,7 +45,7 @@ Clientes chamam `POST /auth/delete` autenticado após provar novamente o `auth_h
 
 ### O que é grátis vs Pro?
 
-Consulte a matriz em [Usar o app](./app#gratis-vs-openkey-pro). Versão curta: grátis inclui cofre básico + sync de servidor com limites de itens; Pro desbloqueia itens ilimitados, exportar, backups criptografados, Nearby, organizações/compartilhamento, anexos e ícones personalizados.
+Consulte a matriz em [Usar o app](./app#gratis-vs-openkey-pro). Versão curta: grátis inclui o cofre completo, sync de servidor, exportar e backups criptografados; Pro desbloqueia Nearby, organizações/compartilhamento, anexos e ícones personalizados.
 
 ### O Nearby não encontra o outro dispositivo (Pro)
 
@@ -74,7 +74,7 @@ Ative o OpenKey como provedor do sistema de senhas e passkeys em **Configuraçõ
 
 ### A importação funcionou mas a exportação está bloqueada
 
-**Importar é grátis; exportar requer Pro** (igual para backups criptografados `.okbak`). Guia: [Importar e exportar](./import-export).
+**Importar, exportar e backups criptografados `.okbak` são grátis.** Guia: [Importar e exportar](./import-export).
 
 ### Como funcionam os anexos?
 
@@ -140,7 +140,7 @@ Em **Definições → Segurança** — não há uma página Autofill separada. O
 
 ### O Nearby é um backup?
 
-Não. A sync de mesclagem move texto cifrado na LAN entre dispositivos emparelhados e com cofre vinculado. A **clonagem de cofre** na configuração é uma cópia completa de uma vez para um dispositivo novo — útil para migrar, mas não substitui backups Pro `.okbak` offline.
+Não. A sync de mesclagem move texto cifrado na LAN entre dispositivos emparelhados e com cofre vinculado. A **clonagem de cofre** na configuração é uma cópia completa de uma vez para um dispositivo novo — útil para migrar, mas não substitui backups criptografados `.okbak` offline.
 
 ## Ainda com problemas?
 

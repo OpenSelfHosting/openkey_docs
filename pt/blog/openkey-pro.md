@@ -7,24 +7,24 @@ cover: /blog/covers/openkey-pro.png
 
 # OpenKey Pro — o que desbloqueia (e o que não)
 
-O cofre principal do OpenKey funciona offline sem assinatura. O **Pro** aumenta limites e desbloqueia extras importantes quando você sincroniza entre dispositivos, exporta ou compartilha com uma equipe. Aqui está a divisão prática — e o aviso do LAN Pro que frequentemente confunde.
+O cofre principal do OpenKey funciona offline sem assinatura. O **Pro** desbloqueia Nearby, compartilhamento, anexos e um ícone personalizado. Aqui está a divisão prática — e o aviso do LAN Pro que frequentemente confunde.
 
 ## O que permanece grátis
 
-- Cofre local criptografado (com limites freemium — veja abaixo)
+- Cofre local criptografado com logins, coleções, cartões, carteiras e segredos ilimitados
+- **Exportação** e backup **`.okbak`** criptografado
+- Lixeira / restaurar itens excluídos
 - [Sincronização do servidor](/pt/guide/server) auto-hospedada (apenas ciphertext)
 - Autofill do sistema / passkeys onde o SO permite
 - Ponte da [extensão do navegador](/pt/guide/extension) para o app desktop desbloqueado
 - **Importação** do Bitwarden, CSVs do navegador, KeePass e mais
 
-Limites do nível grátis (builds mobile/desktop que aplicam Pro): **50** entradas de login; **3** coleções, cartões de pagamento, carteiras cripto e segredos de desenvolvedor cada.
-
 ## O que o Pro desbloqueia
 
 | Capacidade | Notas |
 |------------|--------|
-| Entradas / coleções / cartões / cripto / segredos ilimitados | Remove limites grátis |
-| **Exportação** + backup criptografado **`.okbak`** | Trate exportações como segredo |
+| Planos família | Uma assinatura da casa para os mesmos recursos Pro |
+| Teste de 14 dias | Começa no app após autofill, 10 logins ou uma semana de uso |
 | Sincronização de cofre **Nearby** na LAN | Emparelhar QR, vincular cofre, enviar entrada — [guia](/pt/guide/nearby) |
 | Organizações e compartilhamento | Mesmo servidor auto-hospedado |
 | Anexos em entradas | ~20 MB cada, ciphertext no servidor |

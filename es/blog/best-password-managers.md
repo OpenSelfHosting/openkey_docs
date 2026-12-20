@@ -31,7 +31,7 @@ El autoalojamiento no es una mejora mágica: es un intercambio. Ganas control de
 
 Los niveles gratis son donde los gestores de contraseñas esconden el peaje de la migración. Comprueba los topes *concretos*, porque varían enormemente: unos limitan elementos, otros limitan dispositivos, otros limitan la sync y otros deshabilitan la exportación por completo — lo que significa que puedes entrar pero no salir.
 
-Un nivel gratis que cubre vault + autocompletado + passkeys + sync, con límites de elementos, es realmente utilizable. [OpenKey Free](/es/pricing#free-vs-openkey-pro) es uno de ellos: 50 inicios de sesión, 3 colecciones, 3 tarjetas, 3 monederos, 3 secretos, con sync de servidor y autocompletado incluidos.
+Un nivel gratis que cubre vault + autocompletado + passkeys + sync + exportación es realmente utilizable. [OpenKey Free](/es/pricing#free-vs-openkey-pro) es uno de ellos: inicios de sesión, colecciones, tarjetas, monederos y secretos ilimitados, con sync de servidor, autocompletado, exportación y copia cifrada. Pro añade Nearby, compartición y adjuntos.
 
 ### 4. ¿Funciona el autocompletado en todas partes donde uso?
 

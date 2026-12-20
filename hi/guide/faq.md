@@ -8,7 +8,7 @@
 
 **नहीं।** OpenKey zero-knowledge है: server master password या plaintext vault key कभी नहीं देखता। Password (और कोई डिवाइस जिस पर unlocked session या encrypted local backup बचा है जिसे unlock कर सकें) बिना ciphertext recover नहीं होता।
 
-मज़बूत unique master password और कम से कम एक **Pro** encrypted local backup (`.okbak`) या offline export रखें।
+मज़बूत unique master password और कम से कम एक encrypted local backup (`.okbak`) या offline export रखें।
 
 ### Can the server admin reset my password?
 
@@ -45,7 +45,7 @@ Clients authenticated `POST /auth/delete` current `auth_hash` re-prove करन
 
 ### What is free vs Pro?
 
-[Using the app](./app#free-vs-openkey-pro) में matrix देखें। संक्षेप: free में core vault + item limits के साथ server sync; Pro unlimited items, export, encrypted backups, Nearby, organizations/sharing, attachments, और custom icons unlock करता है।
+[Using the app](./app#free-vs-openkey-pro) में matrix देखें। संक्षेप: free में पूरा vault, server sync, export और encrypted backup; Pro Nearby, organizations/sharing, attachments और custom icons खोलता है।
 
 ### Nearby does not find the other device (Pro)
 
@@ -74,7 +74,7 @@ Windows/Linux पर `Ctrl+Shift+L`, macOS पर `⌘⇧L`। ज़रूर�
 
 ### Import worked but export is locked
 
-**Import free; export Pro ज़रूरी** (encrypted `.okbak` backups के लिए भी)। Walkthrough: [Import & export](./import-export)।
+**Import, export और encrypted `.okbak` backups मुफ़्त हैं।** Walkthrough: [Import & export](./import-export)।
 
 ### How do attachments work?
 
@@ -137,7 +137,7 @@ Default lock 15 minutes (`openkey config set-lock`)। `eval $(openkey unlock)` 
 
 ### Is Nearby a backup?
 
-नहीं। Merge sync paired, vault-linked devices के बीच LAN पर ciphertext ले जाता है। Setup पर **vault clone** नए device पर one-shot full copy है — migration के लिए उपयोगी, फिर भी offline Pro `.okbak` backups का विकल्प नहीं।
+नहीं। Merge sync paired, vault-linked devices के बीच LAN पर ciphertext ले जाता है। Setup पर **vault clone** नए device पर one-shot full copy है — migration के लिए उपयोगी, फिर भी offline encrypted `.okbak` backups का विकल्प नहीं।
 
 ## Still stuck?
 

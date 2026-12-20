@@ -128,6 +128,8 @@ Auth endpoints are rate-limited per client IP. Refresh tokens are hashed at rest
 
 `POST /sync` pushes/pulls ciphertext with **last-write-wins by per-item `revision`**. Soft deletes become **tombstones** so peers learn about removals. Nested folders use collection `parent_uuid`.
 
+While a vault is unlocked, the app and browser extension also watch `GET /sync/revision` and `WS /sync/live`. The socket only signals that ciphertext changed; clients still pull with `POST /sync`.
+
 ### Attachments
 
 Ciphertext only. Max size **20 MB**. Prefer multipart `POST /attachments` for uploads (`uuid`, `entry_uuid`, `filename`, `size_bytes`, optional `content_type`, optional `revision`, file field `file`); `GET /attachments/{uuid}/content` streams encrypted bytes. Batch sync may still carry base64 blobs for offline catch-up.

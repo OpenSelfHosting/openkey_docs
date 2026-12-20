@@ -1,6 +1,6 @@
 # Tarifs
 
-**OpenKey** est gratuit pour un coffre chiffré complet avec des plafonds raisonnables. **OpenKey Pro** supprime les limites et débloque l’export, les sauvegardes, Nearby, le partage et les pièces jointes.
+**OpenKey** est gratuit pour un coffre chiffré complet, y compris l’export et les sauvegardes chiffrées. **OpenKey Pro** débloque Nearby, le partage, les pièces jointes et une icône personnalisée. Un essai Pro de 14 jours est disponible une fois le coffre utilisé.
 
 L’application officielle OpenKey est open source sous licence MIT ; consultez le [code source](https://github.com/OpenSelfHosting/OpenKey).
 
@@ -12,9 +12,10 @@ Voir aussi : [Utiliser l’application](/fr/guide/app#free-vs-openkey-pro) · [O
 
 | Offre | Facturation | Notes |
 |------|---------|--------|
-| **Gratuit** | 0 $ | Coffre de base + sync serveur + autofill + import (avec plafonds d’entrées) |
+| **Gratuit** | 0 $ | Coffre complet, sync serveur, autofill, import, export et sauvegarde chiffrée |
 | **Mensuel** | Abonnement | Renouvellement auto ; résiliable à tout moment dans le magasin |
 | **Annuel** | Abonnement | Renouvellement auto ; en général le meilleur rapport récurrent ; résiliable à tout moment |
+| **Famille mensuel / annuel** | Abonnement | Un abonnement foyer pour les fonctions Pro de partage |
 | **À vie** | Paiement unique | Déblocage Pro permanent pour ce compte magasin |
 
 Les montants exacts apparaissent sous **Réglages → OpenKey Pro** sur Android, iOS et macOS (et autres plateformes IAP lorsqu’elles sont listées).
@@ -23,17 +24,17 @@ Les montants exacts apparaissent sous **Réglages → OpenKey Pro** sur Android,
 
 | | Gratuit | Pro |
 |--|------|-----|
-| Entrées de connexion | Jusqu’à **50** | Illimité |
-| Collections (dossiers) | Jusqu’à **3** | Illimité |
-| Cartes de paiement | Jusqu’à **3** | Illimité |
-| Portefeuilles crypto | Jusqu’à **3** | Illimité |
-| Secrets développeur | Jusqu’à **3** | Illimité |
+| Entrées de connexion | Illimité | Illimité |
+| Collections (dossiers) | Illimité | Illimité |
+| Cartes de paiement | Illimité | Illimité |
+| Portefeuilles crypto | Illimité | Illimité |
+| Secrets développeur | Illimité | Illimité |
 | Sync serveur auto-hébergé | Oui | Oui |
 | Autofill / passkeys (système) | Oui | Oui |
 | Pont extension navigateur | Oui | Oui |
 | Import depuis d’autres gestionnaires | Oui | Oui |
-| **Export** | — | Oui |
-| **Sauvegarde `.okbak` chiffrée** | — | Oui |
+| **Export** | Oui | Oui |
+| **Sauvegarde `.okbak` chiffrée** | Oui | Oui |
 | **Sync coffre Nearby sur LAN** | — | Oui |
 | **Organisations et partage** | — | Oui |
 | **Pièces jointes** (~20 Mo chacune) | — | Oui |
@@ -73,11 +74,11 @@ Les remboursements suivent les politiques du magasin. Voir [Conditions d’utili
 
 ### Le niveau gratuit est-il utilisable sans payer ?
 
-Oui — coffre, autofill, import et sync serveur fonctionnent dans les plafonds ci-dessus.
+Oui — coffre, autofill, import, export, sauvegarde chiffrée et sync serveur sont gratuits.
 
 ### Faut-il Pro pour un serveur auto-hébergé ?
 
-Non. La sync serveur est disponible en Gratuit. Pro ajoute export, sauvegardes, Nearby, orgs/partage, pièces jointes et plafonds plus élevés.
+Non. La sync serveur est disponible en Gratuit. Pro ajoute Nearby, orgs/partage, pièces jointes et une icône personnalisée.
 
 ### Les prix vont-ils changer ?
 

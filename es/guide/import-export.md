@@ -50,11 +50,11 @@ Contraseña / archivo de clave incorrectos → desbloqueo fallido; sin ida y vue
 
 ### OpenKey JSON
 
-Formato de ida y vuelta para exportaciones nativas de OpenKey. Úsalo al mover entre dispositivos sin sync de servidor, o como volcado portable del vault (**Pro** para crear el archivo).
+Formato de ida y vuelta para exportaciones nativas de OpenKey. Úsalo al mover entre dispositivos sin sync de servidor, o como volcado portable del vault.
 
 **Adjuntos:** las exportaciones JSON de OpenKey incluyen *metadatos* de adjuntos en las entradas pero **omiten los blobs de texto cifrado de adjuntos**. Para un vault completo con adjuntos, usa una copia cifrada **`.okbak`**.
 
-## Guía de exportación (Pro)
+## Guía de exportación
 
 1. **Ajustes → Datos → Importar y exportar → Exportar**.
 2. Elige el formato. Para KeePass, define una nueva contraseña de base de datos (y archivo de clave opcional).
@@ -63,7 +63,7 @@ Formato de ida y vuelta para exportaciones nativas de OpenKey. Úsalo al mover e
 
 Exportaciones disponibles: **OpenKey JSON**, **Bitwarden JSON**, **Chrome CSV**, **LastPass CSV**, **KeePass `.kdbx`**, **1Password CSV**.
 
-## Copia de seguridad cifrada (Pro)
+## Copia de seguridad cifrada
 
 **Ajustes → Datos → Copia de seguridad y restauración**
 

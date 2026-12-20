@@ -19,11 +19,12 @@ Les fonctions de base du coffre marchent hors ligne sans abonnement. Sur Android
 
 | | Gratuit | Pro |
 |--|------|-----|
-| Entrées de connexion | Jusqu’à **50** | Illimité |
-| Collections (dossiers) | Jusqu’à **3** | Illimité |
-| Cartes / crypto / secrets | Jusqu’à **3** chacun | Illimité |
+| Entrées de connexion | Illimité | Illimité |
+| Collections (dossiers) | Illimité | Illimité |
+| Cartes / crypto / secrets | Illimité chacun | Illimité |
 | Sync serveur, autofill, import | Oui | Oui |
-| **Export**, sauvegarde **`.okbak`**, **Nearby**, **orgs/partage**, **pièces jointes**, **icône** | — | Oui |
+| **Export**, sauvegarde **`.okbak`** | Oui | Oui |
+| **Nearby**, **orgs/partage**, **pièces jointes**, **icône** | — | Oui |
 
 Gérez l’abonnement dans **Réglages → OpenKey Pro** si la facturation magasin est dispo.
 
@@ -50,7 +51,7 @@ La sync LAN n’échange que du **chiffrement** (LWW par revision). La sync de f
 | **Créer un coffre** | Nouveau départ — choisissez un mot de passe principal fort (12+ caractères avec types mixtes recommandés) |
 | **Se connecter** | Vous avez déjà un compte sur un [serveur auto-hébergé](./server) |
 | **Appareil à proximité** | Copier un coffre existant via Wi‑Fi depuis un autre OpenKey déverrouillé (**Pro**) — [Nearby → Copier le coffre à la configuration](./nearby#copier-le-coffre-à-la-configuration-clonage-de-coffre) |
-| **Restaurer une sauvegarde** | Restaurer un `.okbak` Pro chiffré (même mot de passe principal que la sauvegarde) |
+| **Restaurer une sauvegarde** | Restaurer un `.okbak` chiffré (même mot de passe principal que la sauvegarde) |
 
 Acceptez les avertissements du coffre : **aucune récupération** si vous oubliez le mot de passe principal ; les données sont chiffrées sur l'appareil ; les sauvegardes comptent. Après la configuration, déverrouillez avec le mot de passe principal à chaque ouverture. Le mot de passe principal ne quitte jamais l'appareil en clair.
 
@@ -103,7 +104,7 @@ Détails : [Installer le serveur](./server).
 ## Import, export et sauvegarde
 
 - **Import / export :** déplacez des mots de passe (Bitwarden JSON, Chrome CSV, 1Password CSV, OpenKey JSON). L'export déchiffre sur l'appareil — traitez le fichier comme sensible.
-- **Sauvegarde / restauration locale :** sauvegardes chiffrées de l'appareil (Pro si requis).
+- **Sauvegarde / restauration locale :** sauvegardes chiffrées de l'appareil (`.okbak`).
 - Préférez les sauvegardes hors ligne même avec sync serveur — un mot de passe principal oublié ne peut pas être récupéré depuis le serveur.
 
 ## Bonnes pratiques

@@ -8,7 +8,7 @@
 
 **نہیں۔** OpenKey zero-knowledge ہے: سرور master password یا plaintext vault key نہیں دیکھتا۔ Password کے بغیر (اور بغیر ایسی ڈیوائس جس پر unlocked session یا encrypted local backup ہو جسے unlock کر سکیں)، ciphertext ناقابلِ بحال ہے۔
 
-مضبوط unique master password اور کم از کم ایک **Pro** encrypted local backup (`.okbak`) یا offline export رکھیں۔
+مضبوط unique master password اور کم از کم ایک encrypted local backup (`.okbak`) یا offline export رکھیں۔
 
 ### کیا server admin میرا password reset کر سکتا ہے؟
 
@@ -45,7 +45,7 @@ Clients authenticated `POST /auth/delete` current `auth_hash` دوبارہ ثا�
 
 ### مفت کیا ہے بمقابلہ Pro؟
 
-[ایپ کا استعمال](./app#مفت-بمقابلہ-openkey-pro) میں matrix دیکھیں۔ مختصر: مفت میں بنیادی vault + item limits کے ساتھ server sync؛ Pro unlimited items، export، encrypted backups، Nearby، organizations/sharing، attachments، custom icons کھولتا ہے۔
+[ایپ کا استعمال](./app#مفت-بمقابلہ-openkey-pro) میں matrix دیکھیں۔ مختصر: مفت میں پورا vault، server sync، export اور encrypted backup؛ Pro Nearby، organizations/sharing، attachments اور custom icons کھولتا ہے۔
 
 ### Nearby دوسری ڈیوائس نہیں ملتی (Pro)
 
@@ -74,7 +74,7 @@ Windows/Linux پر `Ctrl+Shift+L`، macOS پر `⌘⇧L`۔ ضرورت ہو تو 
 
 ### Import ہو گیا مگر export locked
 
-**Import مفت؛ export Pro چاہیے** (encrypted `.okbak` backups بھی)۔ Walkthrough: [امپورٹ اور ایکسپورٹ](./import-export)۔
+**Import، export اور encrypted `.okbak` backups مفت ہیں۔** Walkthrough: [امپورٹ اور ایکسپورٹ](./import-export)۔
 
 ### Attachments کیسے کام کرتے ہیں؟
 
@@ -137,7 +137,7 @@ Default lock 15 منٹ (`openkey config set-lock`)۔ دوبارہ `eval $(openke
 
 ### کیا Nearby backup ہے؟
 
-نہیں۔ Merge sync paired، vault-linked ڈیوائسز کے درمیان LAN پر ciphertext لے جاتا ہے۔ Setup پر **vault clone** نئی ڈیوائس پر one-shot مکمل کاپی ہے — migration کے لیے مفید، پھر بھی offline Pro `.okbak` backups کا متبادل نہیں۔
+نہیں۔ Merge sync paired، vault-linked ڈیوائسز کے درمیان LAN پر ciphertext لے جاتا ہے۔ Setup پر **vault clone** نئی ڈیوائس پر one-shot مکمل کاپی ہے — migration کے لیے مفید، پھر بھی offline encrypted `.okbak` backups کا متبادل نہیں۔
 
 ## ابھی بھی پھنسے؟
 

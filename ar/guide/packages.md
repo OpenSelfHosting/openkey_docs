@@ -10,6 +10,7 @@
 | `openkey_server` | MIT | واجهة مزامنة FastAPI بلا معرفة + PostgreSQL |
 | `openkey_extension` | MIT | امتداد متصفح MV3 (Chrome / Firefox) |
 | `openkey_cli` | MIT | CLI للمطوّرين — أسرار وتوليد كلمات مرور ومزامنة |
+| `openkey_mcp` | MIT | خادم MCP محلي لعملاء الذكاء الاصطناعي — حفظ الأسرار دون إرجاع القيم المخزّنة |
 | `openkey_docs` | MIT | هذا الموقع — صفحات المنتج والتوثيق |
 
 لكل حزمة **مفتوحة** README خاص بإعدادها. أبلغ عن مشاكل الأمان إلى **security@openselfhosting.com** — انظر [الأمان](./security).

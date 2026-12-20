@@ -50,11 +50,11 @@ Exports اور backups فائل لکھنے سے پہلے device پر decrypt ہ�
 
 ### OpenKey JSON
 
-OpenKey-native exports کے لیے round-trip format۔ Server sync کے بغیر devices کے درمیان منتقلی، یا portable vault dump (**Pro** فائل بنانے کے لیے)۔
+OpenKey-native exports کے لیے round-trip format۔ Server sync کے بغیر devices کے درمیان منتقلی، یا portable vault dump۔
 
 **Attachments:** OpenKey JSON exports entries پر attachment *metadata* شامل کرتے ہیں مگر **attachment ciphertext blobs چھوڑتے ہیں**۔ attachments سمیت مکمل vault کے لیے encrypted **`.okbak`** backup استعمال کریں۔
 
-## Export walkthrough (Pro)
+## Export walkthrough
 
 1. **Settings → Data → Import & export → Export**۔
 2. Format چنیں۔ KeePass کے لیے نیا database password (اور اختیاری key file) سیٹ کریں۔
@@ -63,7 +63,7 @@ OpenKey-native exports کے لیے round-trip format۔ Server sync کے بغیر
 
 دستیاب exports: **OpenKey JSON**، **Bitwarden JSON**، **Chrome CSV**، **LastPass CSV**، **KeePass `.kdbx`**، **1Password CSV**۔
 
-## Encrypted backup (Pro)
+## Encrypted backup
 
 **Settings → Data → Backup & Restore**
 

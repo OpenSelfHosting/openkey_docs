@@ -50,11 +50,11 @@ Mauvais mot de passe / fichier de clé → déverrouillage échoué ; pas d’al
 
 ### OpenKey JSON
 
-Format aller-retour pour les exports natifs OpenKey. À utiliser pour déplacer entre appareils sans sync serveur, ou comme dump portable du coffre (**Pro** pour créer le fichier).
+Format aller-retour pour les exports natifs OpenKey. À utiliser pour déplacer entre appareils sans sync serveur, ou comme dump portable du coffre.
 
 **Pièces jointes :** les exports JSON OpenKey incluent les *métadonnées* de pièces jointes sur les entrées mais **omettent les blobs ciphertext** des pièces jointes. Pour un coffre complet avec pièces jointes, utilisez plutôt une sauvegarde chiffrée **`.okbak`**.
 
-## Parcours d’export (Pro)
+## Parcours d’export
 
 1. **Réglages → Données → Import et export → Export**.
 2. Choisissez le format. Pour KeePass, définissez un nouveau mot de passe de base (et un fichier de clé optionnel).
@@ -63,7 +63,7 @@ Format aller-retour pour les exports natifs OpenKey. À utiliser pour déplacer 
 
 Exports disponibles : **OpenKey JSON**, **Bitwarden JSON**, **Chrome CSV**, **LastPass CSV**, **KeePass `.kdbx`**, **1Password CSV**.
 
-## Sauvegarde chiffrée (Pro)
+## Sauvegarde chiffrée
 
 **Réglages → Données → Sauvegarde et restauration**
 

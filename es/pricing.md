@@ -1,6 +1,6 @@
 # Precios
 
-**OpenKey** es gratuito para un vault cifrado completo con límites razonables. **OpenKey Pro** elimina los topes y desbloquea exportación, copias de seguridad, Nearby, compartición y adjuntos.
+**OpenKey** es gratuito para un vault cifrado completo, incluida la exportación y las copias cifradas. **OpenKey Pro** desbloquea Nearby, compartición, adjuntos y un icono personalizado. Hay una prueba Pro de 14 días cuando el vault ya está en uso.
 
 La app oficial de OpenKey es de código abierto bajo la Licencia MIT; consulta el [código fuente](https://github.com/OpenSelfHosting/OpenKey).
 
@@ -12,9 +12,10 @@ Relacionado: [Usar la app](/es/guide/app#free-vs-openkey-pro) · [OpenKey Pro ex
 
 | Plan | Facturación | Notas |
 |------|---------|--------|
-| **Gratis** | $0 | Vault básico + sync de servidor + autofill + importación (con límites de ítems) |
+| **Gratis** | $0 | Vault completo, sync de servidor, autofill, importación, exportación y copia cifrada |
 | **Mensual** | Suscripción | Renovación automática; cancela cuando quieras en la tienda |
 | **Anual** | Suscripción | Renovación automática; suele ser el mejor valor recurrente; cancela cuando quieras |
+| **Familiar mensual / anual** | Suscripción | Una suscripción del hogar para las funciones Pro de compartición |
 | **De por vida** | Pago único | Desbloqueo Pro permanente para esa cuenta de tienda |
 
 Los importes exactos aparecen en **Ajustes → OpenKey Pro** en Android, iOS y macOS (y otras plataformas IAP cuando estén listadas).
@@ -23,17 +24,17 @@ Los importes exactos aparecen en **Ajustes → OpenKey Pro** en Android, iOS y m
 
 | | Gratis | Pro |
 |--|------|-----|
-| Entradas de inicio de sesión | Hasta **50** | Ilimitado |
-| Colecciones (carpetas) | Hasta **3** | Ilimitado |
-| Tarjetas de pago | Hasta **3** | Ilimitado |
-| Carteras cripto | Hasta **3** | Ilimitado |
-| Secretos de desarrollador | Hasta **3** | Ilimitado |
+| Entradas de inicio de sesión | Ilimitado | Ilimitado |
+| Colecciones (carpetas) | Ilimitado | Ilimitado |
+| Tarjetas de pago | Ilimitado | Ilimitado |
+| Carteras cripto | Ilimitado | Ilimitado |
+| Secretos de desarrollador | Ilimitado | Ilimitado |
 | Sync de servidor autoalojado | Sí | Sí |
 | Autofill / passkeys (sistema) | Sí | Sí |
 | Puente de extensión del navegador | Sí | Sí |
 | Importar desde otros gestores | Sí | Sí |
-| **Exportar** | — | Sí |
-| **Copia de seguridad `.okbak` cifrada** | — | Sí |
+| **Exportar** | Sí | Sí |
+| **Copia de seguridad `.okbak` cifrada** | Sí | Sí |
 | **Sync de vault Nearby en LAN** | — | Sí |
 | **Organizaciones y compartición** | — | Sí |
 | **Adjuntos** (~20 MB cada uno) | — | Sí |
@@ -73,11 +74,11 @@ Los reembolsos siguen las políticas de la tienda. Ver [Términos de servicio](/
 
 ### ¿Se puede usar el nivel gratis sin pagar?
 
-Sí — vault, autofill, importación y sync de servidor funcionan dentro de los límites anteriores.
+Sí — vault, autofill, importación, exportación, copia cifrada y sync de servidor son gratis.
 
 ### ¿Necesito Pro para un servidor autoalojado?
 
-No. La sync de servidor está en Gratis. Pro añade exportar, copias de seguridad, Nearby, orgs/compartir, adjuntos y límites más altos.
+No. La sync de servidor está en Gratis. Pro añade Nearby, orgs/compartir, adjuntos y un icono personalizado.
 
 ### ¿Cambiarán los precios?
 

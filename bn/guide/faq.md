@@ -8,7 +8,7 @@
 
 **না।** OpenKey zero-knowledge: server master password বা plaintext vault key কখনো দেখে না। Password (ও unlocked session বা encrypted local backup যা unlock করতে পারেন) ছাড়া ciphertext recover নয়।
 
-শক্তিশালী unique master password ও কমপক্ষে এক **Pro** encrypted local backup (`.okbak`) বা offline export রাখুন।
+শক্তিশালী unique master password ও কমপক্ষে এক encrypted local backup (`.okbak`) বা offline export রাখুন।
 
 ### Can the server admin reset my password?
 
@@ -45,7 +45,7 @@ Clients authenticated `POST /auth/delete` current `auth_hash` re-prove-এর �
 
 ### What is free vs Pro?
 
-[Using the app](./app#free-vs-openkey-pro)-এ matrix দেখুন। সংক্ষেপ: free-এ core vault + item limits সহ server sync; Pro unlimited items, export, encrypted backups, Nearby, organizations/sharing, attachments, ও custom icons unlock করে।
+[Using the app](./app#free-vs-openkey-pro)-এ matrix দেখুন। সংক্ষেপ: free-এ পুরো vault, server sync, export ও encrypted backup; Pro Nearby, organizations/sharing, attachments ও custom icons খোলে।
 
 ### Nearby does not find the other device (Pro)
 
@@ -74,7 +74,7 @@ Windows/Linux-এ `Ctrl+Shift+L`, macOS-এ `⌘⇧L`। দরকার হল�
 
 ### Import worked but export is locked
 
-**Import free; export-এ Pro লাগে** (encrypted `.okbak` backups-এর জন্যও)। Walkthrough: [Import & export](./import-export)।
+**Import, export ও encrypted `.okbak` backups ফ্রি।** Walkthrough: [Import & export](./import-export)।
 
 ### How do attachments work?
 
@@ -137,7 +137,7 @@ Default lock 15 minutes (`openkey config set-lock`)। `eval $(openkey unlock)` 
 
 ### Is Nearby a backup?
 
-না। Merge sync paired, vault-linked devices-এর মধ্যে LAN-এ ciphertext নিয়ে যায়। Setup-এ **vault clone** নতুন device-এ one-shot full copy — migration-এর জন্য দরকারি, তবু offline Pro `.okbak` backups-এর বিকল্প নয়।
+না। Merge sync paired, vault-linked devices-এর মধ্যে LAN-এ ciphertext নিয়ে যায়। Setup-এ **vault clone** নতুন device-এ one-shot full copy — migration-এর জন্য দরকারি, তবু offline encrypted `.okbak` backups-এর বিকল্প নয়।
 
 ## Still stuck?
 

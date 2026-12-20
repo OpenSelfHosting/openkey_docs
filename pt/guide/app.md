@@ -19,11 +19,12 @@ Os recursos básicos do cofre funcionam offline sem assinatura. No Android, iOS,
 
 | | Grátis | Pro |
 |--|------|-----|
-| Entradas de login | Até **50** | Ilimitado |
-| Coleções (pastas) | Até **3** | Ilimitado |
-| Cartões / cripto / segredos | Até **3** cada | Ilimitado |
+| Entradas de login | Ilimitado | Ilimitado |
+| Coleções (pastas) | Ilimitado | Ilimitado |
+| Cartões / cripto / segredos | Ilimitado cada | Ilimitado |
 | Sync de servidor, preenchimento, importar | Sim | Sim |
-| **Exportar**, backup **`.okbak`**, **Nearby**, **orgs/compartilhar**, **anexos**, **ícone** | — | Sim |
+| **Exportar**, backup **`.okbak`** | Sim | Sim |
+| **Nearby**, **orgs/compartilhar**, **anexos**, **ícone** | — | Sim |
 
 Gerencie a assinatura em **Configurações → OpenKey Pro** quando houver cobrança da loja.
 
@@ -50,7 +51,7 @@ Em uma instalação nova o app mostra um **seletor** com quatro caminhos:
 | **Criar um cofre** | Começar do zero — escolha uma senha mestra forte (12+ caracteres com tipos mistos recomendados) |
 | **Entrar** | Você já tem conta em um [servidor auto-hospedado](./server) |
 | **Dispositivo próximo** | Copiar um cofre existente por Wi‑Fi de outro OpenKey desbloqueado (**Pro**) — [Nearby → Copiar cofre na configuração](./nearby#copiar-cofre-na-configuração-clonagem-de-cofre) |
-| **Restaurar backup** | Restaurar um `.okbak` Pro criptografado (mesma senha mestra do backup) |
+| **Restaurar backup** | Restaurar um `.okbak` criptografado (mesma senha mestra do backup) |
 
 Aceite os avisos do cofre: **não há recuperação** se esquecer a senha mestra; os dados são criptografados no dispositivo; backups importam. Após a configuração, desbloqueie com a senha mestra sempre que abrir o app. A senha mestra nunca sai do dispositivo em texto claro.
 
@@ -103,7 +104,7 @@ Detalhes: [Instalar o servidor](./server).
 ## Importar, exportar e backup
 
 - **Importar / exportar:** mova senhas para dentro ou fora (Bitwarden JSON, Chrome CSV, 1Password CSV, OpenKey JSON). A exportação descriptografa no dispositivo — trate o arquivo como sensível.
-- **Backup / restauração local:** backups criptografados do dispositivo (Pro onde exigido).
+- **Backup / restauração local:** backups criptografados do dispositivo (`.okbak`).
 - Prefira backups offline mesmo usando sync do servidor — senha mestra esquecida não pode ser recuperada do servidor.
 
 ## Boas práticas

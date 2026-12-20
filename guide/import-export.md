@@ -50,11 +50,11 @@ Wrong password / key file → unlock failed; no server round-trip (all local).
 
 ### OpenKey JSON
 
-Round-trip format for OpenKey-native exports. Use when moving between devices without server sync, or as a portable vault dump (**Pro** to create the file).
+Round-trip format for OpenKey-native exports. Use when moving between devices without server sync, or as a portable vault dump.
 
 **Attachments:** OpenKey JSON exports include attachment *metadata* on entries but **omit attachment ciphertext blobs**. For a full vault including attachments, use an encrypted **`.okbak`** backup or [Nearby vault clone](./nearby#copy-vault-at-setup-vault-clone) instead.
 
-## Export walkthrough (Pro)
+## Export walkthrough
 
 1. **Settings → Data → Import & export → Export**.
 2. Choose format. For KeePass, set a new database password (and optional key file).
@@ -63,7 +63,7 @@ Round-trip format for OpenKey-native exports. Use when moving between devices wi
 
 Available exports: **OpenKey JSON**, **Bitwarden JSON**, **Chrome CSV**, **LastPass CSV**, **KeePass `.kdbx`**, **1Password CSV**.
 
-## Encrypted backup (Pro)
+## Encrypted backup
 
 **Settings → Data → Backup & Restore**
 

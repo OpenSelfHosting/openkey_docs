@@ -7,24 +7,24 @@ cover: /blog/covers/openkey-pro.png
 
 # OpenKey Pro — কী unlock হয় (আর কী হয় না)
 
-OpenKey-এর মূল ভল্ট subscription ছাড়াই অফলাইন কাজ করে। **Pro** limit বাড়ায় এবং ডিভাইস জুড়ে sync, export বা টিমে share করার সময় দরকারি extra unlock করে। এখানে ব্যবহারিক ভাগ — এবং LAN Pro সতর্কতা যা প্রায়ই বিভ্রান্ত করে।
+OpenKey-এর মূল ভল্ট subscription ছাড়াই অফলাইন কাজ করে। **Pro** Nearby, sharing, attachments ও custom icon খোলে। এখানে ব্যবহারিক ভাগ — এবং LAN Pro সতর্কতা যা প্রায়ই বিভ্রান্ত করে।
 
 ## কী free থাকে
 
-- লোকাল এনক্রিপ্টেড ভল্ট (freemium cap — নিচে দেখুন)
+- লোকাল এনক্রিপ্টেড ভল্ট, সীমাহীন login, collection, card, wallet ও secret
+- **Export** ও encrypted **`.okbak`** backup
+- Trash / মুছে ফেলা item restore
 - Self-hosted [server sync](/bn/guide/server) (শুধু ciphertext)
 - OS যেখানে দেয় সেখানে system Autofill / passkey
 - unlocked desktop অ্যাপের [browser extension](/bn/guide/extension) bridge
 - Bitwarden, browser CSV, KeePass ইত্যাদি থেকে **Import**
 
-Free tier cap (Pro enforce করা mobile/desktop build): **50** login entry; **3** collection, payment card, crypto wallet ও developer secret প্রতিটিতে।
-
 ## Pro কী unlock করে
 
 | ক্ষমতা | নোট |
 |------------|--------|
-| Unlimited entry / collection / card / crypto / secret | Free cap সরায় |
-| **Export** + encrypted **`.okbak`** backup | Export secret ধরে নিন |
+| Family plans | একই Pro ফিচারের জন্য একটি household subscription |
+| ১৪ দিনের trial | autofill, ১০ login বা এক সপ্তাহ ব্যবহারের পর অ্যাপে শুরু |
 | **Nearby** LAN vault sync | QR pair, vault link, entry পাঠান — [guide](/bn/guide/nearby) |
 | Organization ও sharing | একই self-hosted server |
 | Entry-তে attachment | প্রতিটি ~20 MB, সার্ভারে ciphertext |

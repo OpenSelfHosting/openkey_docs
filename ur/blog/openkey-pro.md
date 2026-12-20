@@ -7,24 +7,24 @@ cover: /blog/covers/openkey-pro.png
 
 # OpenKey Pro — کیا کھلتا ہے (اور کیا نہیں)
 
-OpenKey کا بنیادی والٹ سبسکرپشن کے بغیر آف لائن کام کرتا ہے۔ **Pro** حدود بڑھاتا ہے اور ایسی اضافی چیزیں کھولتا ہے جو ڈیوائسز پر sync، export یا ٹیم کے ساتھ share کرتے وقت اہم ہوتی ہیں۔ یہ عملی تقسیم — اور LAN Pro کی وہ بات جو اکثر لوگوں کو الجھاتی ہے۔
+OpenKey کا بنیادی والٹ سبسکرپشن کے بغیر آف لائن کام کرتا ہے۔ **Pro** Nearby، sharing، attachments اور custom icon کھولتا ہے۔ یہ عملی تقسیم — اور LAN Pro کی وہ بات جو اکثر لوگوں کو الجھاتی ہے۔
 
 ## کیا مفت رہتا ہے
 
-- مقامی خفیہ شدہ والٹ (freemium caps کے ساتھ — نیچے دیکھیں)
+- مقامی خفیہ شدہ والٹ، بلا حد logins، collections، cards، wallets اور secrets
+- **Export** اور encrypted **`.okbak`** backup
+- Trash / حذف شدہ items بحال
 - Self-hosted [سرور sync](/ur/guide/server) (صرف ciphertext)
 - سسٹم Autofill / passkeys جہاں OS اجازت دے
 - ان لاک شدہ desktop ایپ سے [براؤزر ایکسٹینشن](/ur/guide/extension) bridge
 - Bitwarden، براؤزر CSVs، KeePass وغیرہ سے **Import**
 
-مفت tier کی حدود (mobile/desktop builds جو Pro نافذ کرتے ہیں): **50** login entries؛ **3** collections، payment cards، crypto wallets، اور developer secrets ہر ایک۔
-
 ## Pro کیا کھولتا ہے
 
 | صلاحیت | نوٹس |
 |--------|------|
-| لامحدود entries / collections / cards / crypto / secrets | مفت caps ہٹاتا ہے |
-| **Export** + خفیہ شدہ **`.okbak`** backup | exports کو خفیہ سمجھیں |
+| Family plans | وہی Pro فیچرز کے لیے ایک household subscription |
+| 14 دن کا trial | autofill، 10 logins یا ایک ہفتہ استعمال کے بعد ایپ میں شروع |
 | **Nearby** LAN والٹ sync | QR pair، vault link، entry بھیجیں — [گائیڈ](/ur/guide/nearby) |
 | Organizations اور sharing | وہی self-hosted سرور |
 | entries پر attachments | ~20 MB ہر ایک، سرور پر ciphertext |

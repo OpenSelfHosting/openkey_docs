@@ -1,6 +1,6 @@
 # Preços
 
-**OpenKey** é gratuito para um cofre criptografado completo com limites sensatos. O **OpenKey Pro** remove os tetos e desbloqueia exportação, backups, Nearby, compartilhamento e anexos.
+**OpenKey** é gratuito para um cofre criptografado completo, incluindo exportação e backups criptografados. O **OpenKey Pro** desbloqueia Nearby, compartilhamento, anexos e um ícone personalizado. Há um teste Pro de 14 dias depois que o cofre estiver em uso.
 
 O app oficial do OpenKey é de código aberto sob a Licença MIT; consulte o [código-fonte](https://github.com/OpenSelfHosting/OpenKey).
 
@@ -12,9 +12,10 @@ Relacionado: [Usar o app](/pt/guide/app#grátis-vs-openkey-pro) · [OpenKey Pro 
 
 | Plano | Cobrança | Notas |
 |------|---------|--------|
-| **Grátis** | $0 | Cofre principal + sync de servidor + autofill + importação (com limites de itens) |
+| **Grátis** | $0 | Cofre completo, sync de servidor, autofill, importação, exportação e backup criptografado |
 | **Mensal** | Assinatura | Renovação automática; cancele a qualquer momento na loja |
 | **Anual** | Assinatura | Renovação automática; em geral o melhor valor recorrente; cancele a qualquer momento |
+| **Família mensal / anual** | Assinatura | Uma assinatura da casa para os recursos Pro de compartilhamento |
 | **Vitalício** | Pagamento único | Desbloqueio Pro permanente para essa conta da loja |
 
 Os valores exatos aparecem em **Configurações → OpenKey Pro** no Android, iOS e macOS (e em outras plataformas IAP quando listadas).
@@ -23,17 +24,17 @@ Os valores exatos aparecem em **Configurações → OpenKey Pro** no Android, iO
 
 | | Grátis | Pro |
 |--|------|-----|
-| Entradas de login | Até **50** | Ilimitado |
-| Coleções (pastas) | Até **3** | Ilimitado |
-| Cartões de pagamento | Até **3** | Ilimitado |
-| Carteiras cripto | Até **3** | Ilimitado |
-| Segredos de desenvolvedor | Até **3** | Ilimitado |
+| Entradas de login | Ilimitado | Ilimitado |
+| Coleções (pastas) | Ilimitado | Ilimitado |
+| Cartões de pagamento | Ilimitado | Ilimitado |
+| Carteiras cripto | Ilimitado | Ilimitado |
+| Segredos de desenvolvedor | Ilimitado | Ilimitado |
 | Sync de servidor auto-hospedado | Sim | Sim |
 | Autofill / passkeys (sistema) | Sim | Sim |
 | Ponte da extensão do navegador | Sim | Sim |
 | Importar de outros gerenciadores | Sim | Sim |
-| **Exportar** | — | Sim |
-| **Backup criptografado `.okbak`** | — | Sim |
+| **Exportar** | Sim | Sim |
+| **Backup criptografado `.okbak`** | Sim | Sim |
 | **Sync de cofre Nearby na LAN** | — | Sim |
 | **Organizações e compartilhamento** | — | Sim |
 | **Anexos** (~20 MB cada) | — | Sim |
@@ -73,11 +74,11 @@ Reembolsos seguem as políticas da loja. Veja [Termos de serviço](/pt/terms).
 
 ### O plano gratuito é utilizável sem pagar?
 
-Sim — cofre, autofill, importação e sync auto-hospedado funcionam dentro dos limites acima.
+Sim — cofre, autofill, importação, exportação, backup criptografado e sync auto-hospedado são grátis.
 
 ### Preciso do Pro para um servidor auto-hospedado?
 
-Não. Sync de servidor está disponível no Grátis. O Pro adiciona exportação, backups, Nearby, orgs/compartilhamento, anexos e limites maiores.
+Não. Sync de servidor está disponível no Grátis. O Pro adiciona Nearby, orgs/compartilhamento, anexos e um ícone personalizado.
 
 ### Os preços mudam?
 

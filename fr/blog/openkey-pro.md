@@ -7,24 +7,24 @@ cover: /blog/covers/openkey-pro.png
 
 # OpenKey Pro — ce qui se débloque (et ce qui ne se débloque pas)
 
-Le coffre de base d'OpenKey fonctionne hors ligne sans abonnement. **Pro** relève les limites et débloque des extras importants quand vous synchronisez entre appareils, exportez ou partagez avec une équipe. Voici la répartition pratique — et l'avertissement LAN Pro qui confond souvent.
+Le coffre de base d'OpenKey fonctionne hors ligne sans abonnement. **Pro** débloque Nearby, le partage, les pièces jointes et une icône personnalisée. Voici la répartition pratique — et l'avertissement LAN Pro qui confond souvent.
 
 ## Ce qui reste gratuit
 
-- Coffre local chiffré (avec plafonds freemium — voir ci-dessous)
+- Coffre local chiffré avec identifiants, collections, cartes, portefeuilles et secrets illimités
+- **Export** et sauvegarde **`.okbak`** chiffrée
+- Corbeille / restauration des éléments supprimés
 - [Sync serveur](/fr/guide/server) auto-hébergée (ciphertext uniquement)
 - Autofill système / passkeys là où l'OS le permet
 - Pont [extension navigateur](/fr/guide/extension) vers l'app bureau déverrouillée
 - **Import** depuis Bitwarden, CSV navigateur, KeePass et plus
 
-Plafonds du niveau gratuit (builds mobile/bureau qui appliquent Pro) : **50** entrées de connexion ; **3** collections, cartes de paiement, portefeuilles crypto et secrets développeur chacun.
-
 ## Ce que Pro débloque
 
 | Capacité | Notes |
 |----------|-------|
-| Entrées / collections / cartes / crypto / secrets illimités | Supprime les plafonds gratuits |
-| **Export** + sauvegarde **`.okbak`** chiffrée | Traitez les exports comme secrets |
+| Offres famille | Un abonnement foyer pour les mêmes fonctions Pro |
+| Essai de 14 jours | Démarre dans l’app après l’autofill, 10 identifiants ou une semaine d’usage |
 | Sync de coffre **Nearby** sur LAN | Appariement QR, liaison du coffre, envoi d'entrée — [guide](/fr/guide/nearby) |
 | Organisations et partage | Même serveur auto-hébergé |
 | Pièces jointes sur les entrées | ~20 Mo chacune, ciphertext sur le serveur |

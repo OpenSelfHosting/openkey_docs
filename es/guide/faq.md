@@ -8,7 +8,7 @@ Respuestas cortas a preguntas habituales. Contexto más amplio: [Seguridad](./se
 
 **No.** OpenKey es zero-knowledge: el servidor nunca ve la contraseña maestra ni la clave del vault en texto plano. Sin la contraseña (y sin un dispositivo que aún tenga una sesión desbloqueada o una copia local cifrada que puedas desbloquear), el texto cifrado es irrecuperable.
 
-Mantén una contraseña maestra fuerte y única y al menos una copia local cifrada **Pro** (`.okbak`) o una exportación sin conexión.
+Mantén una contraseña maestra fuerte y única y al menos una copia local cifrada (`.okbak`) o una exportación sin conexión.
 
 ### ¿Puede el administrador del servidor restablecer mi contraseña?
 
@@ -45,7 +45,7 @@ Los clientes llaman a `POST /auth/delete` autenticado tras volver a demostrar el
 
 ### ¿Qué es gratis frente a Pro?
 
-Consulta la matriz en [Usar la app](./app#gratis-frente-a-openkey-pro). Versión corta: gratis incluye vault básico + sync de servidor con límites de elementos; Pro desbloquea elementos ilimitados, exportar, copias cifradas, Nearby, organizaciones/compartir, adjuntos e iconos personalizados.
+Consulta la matriz en [Usar la app](./app#gratis-frente-a-openkey-pro). Versión corta: gratis incluye el vault completo, sync de servidor, exportar y copias cifradas; Pro desbloquea Nearby, organizaciones/compartir, adjuntos e iconos personalizados.
 
 ### Nearby no encuentra el otro dispositivo (Pro)
 
@@ -74,7 +74,7 @@ Activa OpenKey como proveedor del sistema de contraseñas y passkeys en **Ajuste
 
 ### La importación funcionó pero la exportación está bloqueada
 
-**Importar es gratis; exportar requiere Pro** (igual para copias cifradas `.okbak`). Guía: [Importar y exportar](./import-export).
+**Importar, exportar y las copias cifradas `.okbak` son gratis.** Guía: [Importar y exportar](./import-export).
 
 ### ¿Cómo funcionan los adjuntos?
 
@@ -140,7 +140,7 @@ En **Ajustes → Seguridad** — no hay una página Autofill aparte. OpenKey no 
 
 ### ¿Nearby es una copia de seguridad?
 
-No. La sync de fusión mueve texto cifrado en la LAN entre dispositivos emparejados y con vault vinculado. La **clonación de vault** en la configuración es una copia completa de una sola vez a un dispositivo nuevo — útil para migrar, pero no sustituye las copias Pro `.okbak` sin conexión.
+No. La sync de fusión mueve texto cifrado en la LAN entre dispositivos emparejados y con vault vinculado. La **clonación de vault** en la configuración es una copia completa de una sola vez a un dispositivo nuevo — útil para migrar, pero no sustituye las copias cifradas `.okbak` sin conexión.
 
 ## ¿Sigues atascado?
 

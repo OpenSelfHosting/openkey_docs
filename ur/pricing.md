@@ -1,6 +1,6 @@
 # قیمتیں
 
-**OpenKey** معقول حدود کے ساتھ مکمل encrypted vault کے لیے مفت ہے۔ **OpenKey Pro** حدیں ہٹاتا ہے اور export، backups، Nearby، sharing اور attachments کھولتا ہے۔
+**OpenKey** مکمل encrypted vault کے لیے مفت ہے، بشمول export اور encrypted backups۔ **OpenKey Pro** Nearby، sharing، attachments اور custom icon کھولتا ہے۔ vault استعمال ہونے کے بعد 14 دن کا Pro trial دستیاب ہے۔
 
 OpenKey کا official app MIT License کے تحت open source ہے؛ [source code](https://github.com/OpenSelfHosting/OpenKey) دیکھیں۔
 
@@ -12,9 +12,10 @@ OpenKey کا official app MIT License کے تحت open source ہے؛ [source cod
 
 | منصوبہ | بلنگ | نوٹس |
 |------|---------|--------|
-| **مفت** | $0 | بنیادی vault + سرور sync + autofill + import (آئٹم کی حدوں کے ساتھ) |
+| **مفت** | $0 | مکمل vault، سرور sync، autofill، import، export اور encrypted backup |
 | **ماہانہ** | سبسکرپشن | خودکار تجدید؛ اسٹور میں کسی بھی وقت منسوخ کریں |
 | **سالانہ** | سبسکرپشن | خودکار تجدید؛ عام طور پر بہترین بار بار کی قیمت؛ کسی بھی وقت منسوخ کریں |
+| **خاندانی ماہانہ / سالانہ** | سبسکرپشن | Pro شیئرنگ فیچرز کے لیے ایک گھریلو سبسکرپشن |
 | **لائف ٹائم** | ایک بار کی ادائیگی | اس اسٹور اکاؤنٹ کے لیے مستقل Pro unlock |
 
 درست رقمیں Android، iOS اور macOS پر **Settings → OpenKey Pro** کے تحت (اور دیگر IAP پلیٹ فارمز پر جب فہرست میں ہوں)۔
@@ -23,17 +24,17 @@ OpenKey کا official app MIT License کے تحت open source ہے؛ [source cod
 
 | | مفت | Pro |
 |--|------|-----|
-| لاگ ان اندراجات | زیادہ سے زیادہ **50** | بلا حد |
-| کلیکشنز (فولڈرز) | زیادہ سے زیادہ **3** | بلا حد |
-| ادائیگی کارڈز | زیادہ سے زیادہ **3** | بلا حد |
-| کرپٹو والٹس | زیادہ سے زیادہ **3** | بلا حد |
-| ڈویلپر سیکریٹس | زیادہ سے زیادہ **3** | بلا حد |
+| لاگ ان اندراجات | بلا حد | بلا حد |
+| کلیکشنز (فولڈرز) | بلا حد | بلا حد |
+| ادائیگی کارڈز | بلا حد | بلا حد |
+| کرپٹو والٹس | بلا حد | بلا حد |
+| ڈویلپر سیکریٹس | بلا حد | بلا حد |
 | Self-hosted سرور sync | ہاں | ہاں |
 | Autofill / passkeys (سسٹم) | ہاں | ہاں |
 | براؤزر ایکسٹینشن bridge | ہاں | ہاں |
 | دوسرے مینیجرز سے import | ہاں | ہاں |
-| **Export** | — | ہاں |
-| **Encrypted `.okbak` backup** | — | ہاں |
+| **Export** | ہاں | ہاں |
+| **Encrypted `.okbak` backup** | ہاں | ہاں |
 | **Nearby LAN vault sync** | — | ہاں |
 | **Organizations اور sharing** | — | ہاں |
 | **Attachments** (~20 MB ہر ایک) | — | ہاں |
@@ -69,11 +70,11 @@ Refunds اسٹور کی پالیسیوں کے مطابق۔ دیکھیں [سرو�
 
 ### کیا مفت tier بغیر ادائیگی کے قابلِ استعمال ہے؟
 
-ہاں — vault، autofill، import اور self-hosted sync اوپر کی حدوں میں کام کرتے ہیں۔
+ہاں — vault، autofill، import، export، encrypted backup اور self-hosted sync مفت ہیں۔
 
 ### کیا self-hosted سرور کے لیے Pro چاہیے؟
 
-نہیں۔ سرور sync مفت پر دستیاب ہے۔ Pro export، backups، Nearby، orgs/sharing، attachments اور زیادہ حدیں شامل کرتا ہے۔
+نہیں۔ سرور sync مفت پر دستیاب ہے۔ Pro Nearby، orgs/sharing، attachments اور custom icon شامل کرتا ہے۔
 
 ### کیا قیمتیں بدلیں گی؟
 

@@ -1,6 +1,6 @@
 # Pricing
 
-**OpenKey** is free for a full encrypted vault with sensible limits. **OpenKey Pro** removes caps and unlocks export, backups, Nearby, sharing, and attachments.
+**OpenKey** is free for a full encrypted vault, including export and encrypted backups. **OpenKey Pro** unlocks Nearby, sharing, attachments, and a custom app icon. A 14-day Pro trial is available after the vault is in use.
 
 The official OpenKey app is open source under the MIT License; review the [source code](https://github.com/OpenSelfHosting/OpenKey).
 
@@ -12,9 +12,10 @@ Related: [Using the app](/guide/app#free-vs-openkey-pro) · [OpenKey Pro explain
 
 | Plan | Billing | Notes |
 |------|---------|--------|
-| **Free** | $0 | Core vault + server sync + autofill + import (with item caps) |
+| **Free** | $0 | Full vault, server sync, autofill, import, export, and encrypted backup |
 | **Monthly** | Subscription | Auto-renew; cancel anytime in the store |
 | **Yearly** | Subscription | Auto-renew; usually best recurring value; cancel anytime |
+| **Family monthly / yearly** | Subscription | One household subscription for Pro sharing features |
 | **Lifetime** | One-time | Permanent Pro unlock for that store account |
 
 Exact amounts appear under **Settings → OpenKey Pro** on Android, iOS, and macOS (and other IAP platforms when listed).
@@ -23,21 +24,23 @@ Exact amounts appear under **Settings → OpenKey Pro** on Android, iOS, and mac
 
 | | Free | Pro |
 |--|------|-----|
-| Login entries | Up to **50** | Unlimited |
-| Collections (folders) | Up to **3** | Unlimited |
-| Payment cards | Up to **3** | Unlimited |
-| Crypto wallets | Up to **3** | Unlimited |
-| Developer secrets | Up to **3** | Unlimited |
+| Login entries | Unlimited | Unlimited |
+| Collections (folders) | Unlimited | Unlimited |
+| Payment cards | Unlimited | Unlimited |
+| Crypto wallets | Unlimited | Unlimited |
+| Developer secrets | Unlimited | Unlimited |
 | Self-hosted server sync | Yes | Yes |
 | Autofill / passkeys (system) | Yes | Yes |
 | Browser extension bridge | Yes | Yes |
 | Import from other managers | Yes | Yes |
-| **Export** | — | Yes |
-| **Encrypted `.okbak` backup** | — | Yes |
+| **Export** | Yes | Yes |
+| **Encrypted `.okbak` backup** | Yes | Yes |
+| Trash | Yes | Yes |
 | **Nearby LAN vault sync** | — | Yes |
 | **Organizations & sharing** | — | Yes |
 | **Attachments** (~20 MB each) | — | Yes |
 | **Custom app icon** | — | Yes |
+| **14-day Pro trial** | After the vault is in use | — |
 
 Zero-knowledge stays the same on Free and Pro: the server still only sees ciphertext. Pro unlocks client features and limits — it is not a hosted “cloud vault” from OpenSelfHosting.
 
@@ -45,7 +48,7 @@ Zero-knowledge stays the same on Free and Pro: the server still only sees cipher
 
 1. Install OpenKey from a [download channel](/guide/download) that supports in-app purchases (Play Store, App Store, Mac App Store when listed).
 2. Unlock your vault → **Settings → OpenKey Pro**.
-3. Choose **Monthly**, **Yearly**, or **Lifetime** and complete the store purchase.
+3. Choose **Yearly**, **Monthly**, **Family**, or **Lifetime** and complete the store purchase. A 14-day trial can be started in the app after autofill, 10 saved logins, or a week of use.
 4. Use **Restore purchases** / refresh status if you reinstall or switch devices on the same store account.
 
 ### Windows & Linux
@@ -69,11 +72,11 @@ Refunds follow the store’s policies. See [Terms of Service](/terms).
 
 ### Is the free tier usable without paying?
 
-Yes — vault, autofill, import, and self-hosted sync work within the caps above.
+Yes — vault, autofill, import, export, encrypted backup, and self-hosted sync are free.
 
 ### Do I need Pro for a self-hosted server?
 
-No. Server sync is available on Free. Pro adds export, backups, Nearby, orgs/sharing, attachments, and higher limits.
+No. Server sync is available on Free. Pro adds Nearby, orgs/sharing, attachments, and a custom icon.
 
 ### Will prices change?
 

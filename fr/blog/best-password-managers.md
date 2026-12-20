@@ -31,7 +31,7 @@ L'auto-hébergement n'est pas une amélioration magique — c'est un arbitrage. 
 
 Les paliers gratuits sont là où les gestionnaires de mots de passe cachent la taxe de migration. Vérifiez les plafonds *précis*, car ils varient énormément : certains limitent les éléments, d'autres les appareils, d'autres la sync, d'autres encore désactivent complètement l'export — ce qui signifie que vous pouvez entrer mais pas sortir.
 
-Un palier gratuit qui couvre coffre + Autofill + passkeys + sync, avec des plafonds d'éléments, est réellement utilisable. [OpenKey Free](/fr/pricing#free-vs-openkey-pro) est de ceux-là : 50 connexions, 3 collections, 3 cartes, 3 portefeuilles, 3 secrets, avec sync serveur et Autofill incluses.
+Un palier gratuit qui couvre coffre + Autofill + passkeys + sync + export est réellement utilisable. [OpenKey Free](/fr/pricing#free-vs-openkey-pro) est de ceux-là : identifiants, collections, cartes, portefeuilles et secrets illimités, avec sync serveur, Autofill, export et sauvegarde chiffrée. Pro ajoute Nearby, le partage et les pièces jointes.
 
 ### 4. L'Autofill fonctionne-t-il partout où j'en ai besoin ?
 

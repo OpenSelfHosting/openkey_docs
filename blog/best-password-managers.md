@@ -31,7 +31,7 @@ Self-hosting is not a magic upgrade — it is a trade. You gain control of the s
 
 Free tiers are where password managers hide the migration tax. Check the *specific* caps, because they differ wildly: some limit items, some limit devices, some limit sync, some disable export entirely — which means you can move in but not out.
 
-A free tier that covers vault + autofill + passkeys + sync, with item limits, is genuinely usable. [OpenKey Free](/pricing#free-vs-openkey-pro) is one of these: 50 logins, 3 collections, 3 cards, 3 wallets, 3 secrets, with server sync and autofill included.
+A free tier that covers vault + autofill + passkeys + sync + export is genuinely usable. [OpenKey Free](/pricing#free-vs-openkey-pro) includes unlimited logins, collections, cards, wallets, and secrets, with server sync, autofill, export, and encrypted backup. Pro adds Nearby, sharing, and attachments.
 
 ### 4. Does autofill work everywhere I use?
 

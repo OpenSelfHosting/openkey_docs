@@ -19,11 +19,12 @@ OpenKey Android، iOS، macOS، Linux اور Windows کے لیے موبائل ا
 
 | | مفت | Pro |
 |--|------|-----|
-| لاگ ان اندراجات | زیادہ سے زیادہ **50** | بلا حد |
-| کلیکشنز (فولڈرز) | زیادہ سے زیادہ **3** | بلا حد |
-| کارڈز / کرپٹو / سیکریٹس | ہر ایک زیادہ سے زیادہ **3** | بلا حد |
+| لاگ ان اندراجات | بلا حد | بلا حد |
+| کلیکشنز (فولڈرز) | بلا حد | بلا حد |
+| کارڈز / کرپٹو / سیکریٹس | ہر ایک بلا حد | بلا حد |
 | سرور سنک، آٹوفل، امپورٹ | ہاں | ہاں |
-| **ایکسپورٹ**، **`.okbak` بیک اپ**، **Nearby**، **orgs/شیئر**، **اٹیچمنٹس**، **آئیکن** | — | ہاں |
+| **ایکسپورٹ**، **`.okbak` بیک اپ** | ہاں | ہاں |
+| **Nearby**، **orgs/شیئر**، **اٹیچمنٹس**، **آئیکن** | — | ہاں |
 
 اسٹور بلنگ جہاں دستیاب ہو: **Settings → OpenKey Pro**۔
 
@@ -50,7 +51,7 @@ LAN سنک صرف **ciphertext** بھیجتا ہے (revision کے مطابق LWW
 | **Create a vault** | نیا آغاز — مضبوط master password (12+ مخلوط حروف تجویز) |
 | **Sign in** | پہلے سے [self-hosted server](./server) پر account |
 | **Nearby device** | دوسرے unlocked OpenKey سے Wi‑Fi پر vault کاپی (**Pro**) — [Nearby → Setup پر vault کاپی](./nearby#setup-پر-vault-کاپی-کریں-vault-clone) |
-| **Restore backup** | Pro encrypted `.okbak` restore (backup والا ہی master password) |
+| **Restore backup** | encrypted `.okbak` restore (backup والا ہی master password) |
 
 Vault notices قبول کریں: master password بھولنے پر **کوئی recovery نہیں**؛ ڈیٹا device پر encrypted؛ backups اہم ہیں۔ Setup کے بعد ایپ کھولنے پر master password سے unlock کریں۔ Master password کبھی plaintext میں device نہیں چھوڑتا۔
 
@@ -103,7 +104,7 @@ Vault notices قبول کریں: master password بھولنے پر **کوئی re
 ## Import، export اور backup
 
 - **Import / export:** passwords اندر/باہر منتقل (Bitwarden JSON، Chrome CSV، 1Password CSV، OpenKey JSON)۔ export device پر decrypt — file sensitive سمجھیں۔
-- **Local backup / restore:** encrypted device backups (جہاں Pro required)۔
+- **Local backup / restore:** encrypted device backups (`.okbak`)۔
 - server sync کے باوجود offline backups ترجیح دیں — بھولا master password server سے recover نہیں ہو سکتا۔
 
 ## اچھی عادات

@@ -52,7 +52,7 @@ The extension uses `<all_urls>` host / content-script matches so autofill, login
 
 1. Set **Self-hosted server URL** in the popup or Options.
 2. **Create account** (register) or **Unlock** (prelogin + login with the same email and master password as the app).
-3. Ciphertext syncs through `POST /sync`. Master password never leaves the client.
+3. Ciphertext syncs through `POST /sync`. While unlocked, the extension also listens on `WS /sync/live` (and polls `GET /sync/revision`) so vault changes from the app or another device appear without a manual sync. Master password never leaves the client.
 
 ### Desktop app bridge
 

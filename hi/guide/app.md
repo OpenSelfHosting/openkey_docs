@@ -19,11 +19,12 @@ OpenKey Android, iOS, macOS, Linux और Windows के लिए मोबा�
 
 | | मुफ़्त | Pro |
 |--|------|-----|
-| लॉगिन प्रविष्टियाँ | अधिकतम **50** | असीमित |
-| कलेक्शन्स (फ़ोल्डर) | अधिकतम **3** | असीमित |
-| कार्ड / क्रिप्टो / सीक्रेट | प्रत्येक अधिकतम **3** | असीमित |
+| लॉगिन प्रविष्टियाँ | असीमित | असीमित |
+| कलेक्शन्स (फ़ोल्डर) | असीमित | असीमित |
+| कार्ड / क्रिप्टो / सीक्रेट | प्रत्येक असीमित | असीमित |
 | सर्वर सिंक, ऑटोफ़िल, इंपोर्ट | हाँ | हाँ |
-| **एक्सपोर्ट**, **`.okbak` बैकअप**, **Nearby**, **orgs/शेयर**, **अटैचमेंट**, **आइकन** | — | हाँ |
+| **एक्सपोर्ट**, **`.okbak` बैकअप** | हाँ | हाँ |
+| **Nearby**, **orgs/शेयर**, **अटैचमेंट**, **आइकन** | — | हाँ |
 
 स्टोर बिलिंग जहाँ उपलब्ध हो: **सेटिंग्स → OpenKey Pro**।
 
@@ -50,7 +51,7 @@ LAN सिंक केवल **ciphertext** भेजता है (revision �
 | **Create a vault** | नया शुरू — मज़बूत master password (12+ मिश्रित वर्ण अनुशंसित) |
 | **Sign in** | पहले से [self-hosted server](./server) पर account |
 | **Nearby device** | दूसरे unlocked OpenKey से Wi‑Fi पर vault कॉपी (**Pro**) — [Nearby → Copy vault at setup](./nearby#setup-पर-vault-कॉपी-करें-vault-clone) |
-| **Restore backup** | Pro encrypted `.okbak` restore (backup वाला ही master password) |
+| **Restore backup** | encrypted `.okbak` restore (backup वाला ही master password) |
 
 Vault notices स्वीकार करें: master password भूलने पर **कोई पुनर्प्राप्ति नहीं**; डेटा डिवाइस पर एन्क्रिप्टेड; बैकअप महत्वपूर्ण। Setup के बाद ऐप खोलने पर master password से unlock करें। Master password कभी plaintext में डिवाइस नहीं छोड़ता।
 
@@ -103,7 +104,7 @@ Vault notices स्वीकार करें: master password भूलन�
 ## Import, export और बैकअप
 
 - **Import / export:** पासवर्ड अंदर/बाहर ले जाएँ (Bitwarden JSON, Chrome CSV, 1Password CSV, OpenKey JSON)। export डिवाइस पर decrypt — फ़ाइल को संवेदनशील मानें।
-- **Local backup / restore:** एन्क्रिप्टेड डिवाइस बैकअप (जहाँ आवश्यक Pro)।
+- **Local backup / restore:** एन्क्रिप्टेड डिवाइस बैकअप (`.okbak`)।
 - सर्वर सिंक के बावजूद offline बैकअप रखें — भूला मास्टर पासवर्ड सर्वर से पुनर्प्राप्त नहीं हो सकता।
 
 ## अच्छी आदतें

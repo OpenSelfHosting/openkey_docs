@@ -8,7 +8,7 @@ Short answers to common questions. Deeper background: [Security](./security), [S
 
 **No.** OpenKey is zero-knowledge: the server never sees the master password or plaintext vault key. Without the password (and any device that still has an unlocked session or encrypted local backup you can unlock), ciphertext is unrecoverable.
 
-Keep a strong unique master password and at least one **Pro** encrypted local backup (`.okbak`) or export offline.
+Keep a strong unique master password and at least one encrypted local backup (`.okbak`) or export offline.
 
 ### Can the server admin reset my password?
 
@@ -45,7 +45,7 @@ Clients call authenticated `POST /auth/delete` after re-proving the current `aut
 
 ### What is free vs Pro?
 
-See the matrix in [Using the app](./app#free-vs-openkey-pro). Short version: free includes core vault + server sync with item limits; Pro unlocks unlimited items, export, encrypted backups, Nearby, organizations/sharing, attachments, and custom icons.
+See the matrix in [Using the app](./app#free-vs-openkey-pro). Short version: free includes the full vault, server sync, export, and encrypted backups; Pro unlocks Nearby, organizations/sharing, attachments, and custom icons. A 14-day Pro trial is available after the vault is in use.
 
 ### Nearby does not find the other device (Pro)
 
@@ -88,7 +88,7 @@ Unlock the vault → **Settings → Data → Termux / CLI** → install Node, `n
 
 ### Import worked but export is locked
 
-**Import is free; export requires Pro** (same for encrypted `.okbak` backups). Walkthrough: [Import & export](./import-export).
+**Import, export, and encrypted `.okbak` backups are free.** Walkthrough: [Import & export](./import-export).
 
 ### How do attachments work?
 
@@ -150,7 +150,7 @@ Under **Settings → Security** — there is no separate Autofill page. Toggle t
 
 ### Is Nearby a backup?
 
-No. Merge sync moves ciphertext on the LAN between paired, vault-linked devices. **Vault clone** at setup is a one-shot full copy onto a new device — useful for migration, still not a substitute for offline Pro `.okbak` backups.
+No. Merge sync moves ciphertext on the LAN between paired, vault-linked devices. **Vault clone** at setup is a one-shot full copy onto a new device — useful for migration, still not a substitute for offline encrypted `.okbak` backups.
 
 ## Still stuck?
 
