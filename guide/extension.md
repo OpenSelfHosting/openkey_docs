@@ -29,7 +29,7 @@ Browsers may require you to confirm or remap the command under extension keyboar
 
 ## Install
 
-Install the Chrome extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/cmebbcnocamcolnedgafbkeelejldoga?utm_source=item-share-cp). For Edge, Brave, Vivaldi, LibreWolf, Firefox, or manual installation, build and load locally:
+Install the Chrome extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/cmebbcnocamcolnedgafbkeelejldoga?utm_source=item-share-cp). In the desktop app, **Settings → Data → Browser extension** detects installed browsers and can open the store in the selected browser. For Edge, Brave, Vivaldi, LibreWolf, Firefox, or manual installation, build and load locally:
 
 ```bash
 cd openkey_extension
@@ -40,7 +40,7 @@ npm run build
 - **Chrome / Edge / Brave:** `chrome://extensions` → Developer mode → **Load unpacked** → select `dist/`
 - **Firefox:** `about:debugging` → This Firefox → **Load Temporary Add-on** → pick `dist/manifest.json`
 
-Copy the extension ID from the popup or Options page — you need it to connect the desktop bridge on Chromium browsers.
+The official Chrome Web Store extension ID (`cmebbcnocamcolnedgafbkeelejldoga`) is filled in automatically when you tap **Connect extension**. Paste a different ID only for an unpacked developer build.
 
 ## Permissions
 
