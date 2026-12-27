@@ -1,0 +1,321 @@
+/* Refinement layer: keep the paper + forest world, raise contrast, rhythm, and scanability. */
+
+::selection {
+  background: color-mix(in srgb, var(--ok-teal) 28%, transparent);
+  color: var(--ok-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ok-teal);
+  outline-offset: 3px;
+}
+
+html {
+  scrollbar-color: color-mix(in srgb, var(--ok-teal) 45%, var(--ok-line)) var(--vp-c-bg);
+  caret-color: var(--ok-teal);
+}
+
+.ok-hero {
+  min-height: clamp(520px, calc(100svh - var(--vp-nav-height, 64px)), 760px);
+  padding-block: clamp(2.5rem, 5vw, 4.5rem) clamp(3rem, 6vw, 5rem);
+}
+
+.ok-hero__brand {
+  font-size: clamp(3.4rem, 7.4vw, 6rem);
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.ok-hero__tagline {
+  color: var(--ok-ink);
+  text-wrap: balance;
+}
+
+.ok-dl__lead {
+  color: var(--ok-ink-soft);
+  font-size: 1.02rem;
+}
+
+.ok-home-band,
+.ok-showcase {
+  padding-block: clamp(3rem, 6vw, 5.25rem);
+}
+
+.ok-showcase__inner {
+  gap: clamp(1.75rem, 4vw, 3.75rem);
+}
+
+.ok-showcase__title {
+  color: var(--ok-teal);
+}
+
+.ok-showcase__body {
+  color: var(--ok-ink);
+  max-width: 34rem;
+}
+
+/* Content stays visible if reveal never runs. Do not fade it out again on scroll. */
+.ok-home-band[data-ok-reveal] .ok-home-section__title,
+.ok-home-band[data-ok-reveal] .ok-platform-tile,
+.ok-home-band[data-ok-reveal] .ok-cta-card,
+.ok-showcase[data-ok-reveal] .ok-showcase__copy,
+.ok-showcase[data-ok-reveal] .ok-showcase__media,
+.ok-home-band[data-ok-reveal].is-in .ok-home-section__title,
+.ok-home-band[data-ok-reveal].is-in .ok-platform-tile,
+.ok-home-band[data-ok-reveal].is-in .ok-cta-card,
+.ok-showcase[data-ok-reveal].is-in .ok-showcase__copy,
+.ok-showcase[data-ok-reveal].is-in .ok-showcase__media {
+  opacity: 1;
+  animation: none;
+}
+
+.ok-platform-grid {
+  align-items: stretch;
+  gap: 0.85rem 0.9rem;
+}
+
+.ok-platform-tile {
+  width: auto;
+  min-width: 6.4rem;
+  height: auto;
+  min-height: 6.4rem;
+  padding: 0.75rem 0.55rem 0.6rem;
+  gap: 0.4rem;
+  transform: none;
+}
+
+.ok-platform-tile:nth-child(3n),
+.ok-platform-tile:nth-child(3n + 1),
+.ok-platform-tile:nth-child(5n) {
+  transform: none;
+}
+
+.ok-platform-tile:hover {
+  transform: translateY(-3px);
+}
+
+.ok-platform-tile__label {
+  display: block;
+  max-width: 7.2rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--ok-ink);
+  text-wrap: balance;
+}
+
+.ok-cta-card__body {
+  text-wrap: balance;
+}
+
+.ok-blog-list {
+  gap: 1rem;
+}
+
+.ok-blog-card {
+  grid-template-columns: minmax(220px, 0.92fr) minmax(0, 1.08fr);
+  border-radius: 1rem;
+}
+
+.ok-blog-card__media {
+  display: grid;
+  place-items: center;
+  background: var(--ok-paper-deep);
+  min-height: 0;
+}
+
+.ok-blog-card__cover {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  aspect-ratio: 1200 / 630;
+  object-fit: contain;
+  object-position: center;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.ok-blog-card__title {
+  text-wrap: balance;
+}
+
+.ok-plans {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.ok-plan {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 1.35rem 1.3rem 1.25rem;
+  border: 1px solid var(--ok-line);
+  border-radius: 1rem;
+  background: var(--vp-c-bg-elv);
+}
+
+.ok-plan--pro {
+  border-color: color-mix(in srgb, var(--ok-teal) 42%, var(--ok-line));
+  background: color-mix(in srgb, var(--ok-teal) 7%, var(--vp-c-bg-elv));
+}
+
+.ok-plan__name,
+.ok-plan__price,
+.ok-plan__body {
+  margin: 0;
+}
+
+.vp-doc h2.ok-plan__name {
+  margin: 0;
+  border: 0;
+  padding: 0;
+  font-size: 0.82rem;
+  line-height: 1.3;
+}
+
+.ok-plan__name {
+  font-family: var(--ok-display-font);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ok-teal);
+}
+
+html[dir='rtl'] .ok-plan__name {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.ok-plan__price {
+  font-family: var(--ok-display-font);
+  font-size: clamp(1.45rem, 2.4vw, 1.85rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: var(--ok-ink);
+}
+
+.ok-plan__body {
+  color: var(--ok-ink);
+  line-height: 1.5;
+}
+
+.ok-plan__points {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+  color: var(--ok-ink-soft);
+}
+
+.ok-plan__points li {
+  padding-inline-start: 1.05rem;
+  position: relative;
+}
+
+.ok-plan__points li::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.55em;
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 99px;
+  background: var(--ok-teal);
+}
+
+.ok-plan__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  min-height: 2.6rem;
+  margin-top: auto;
+  padding: 0 1rem;
+  border-radius: 0.6rem;
+  background: var(--ok-teal);
+  color: #f4faf7 !important;
+  font-weight: 700;
+  text-decoration: none !important;
+}
+
+.ok-plan__cta--ghost {
+  background: transparent;
+  color: var(--ok-ink) !important;
+  border: 1px solid var(--ok-line);
+}
+
+.ok-plan__cta:hover {
+  background: var(--ok-teal-bright);
+}
+
+.dark .ok-plan__cta {
+  background: var(--vp-c-brand-3);
+}
+
+.dark .ok-plan__cta:hover {
+  background: color-mix(in srgb, var(--vp-c-brand-3) 72%, var(--ok-teal));
+}
+
+.ok-plan__cta--ghost:hover {
+  border-color: var(--ok-teal);
+  color: var(--ok-teal) !important;
+  background: var(--vp-c-brand-soft);
+}
+
+.vp-doc table {
+  display: block;
+  overflow-x: auto;
+  border: 1px solid var(--ok-line);
+  border-radius: 0.75rem;
+}
+
+.vp-doc table th,
+.vp-doc table td {
+  padding: 0.7rem 0.85rem;
+}
+
+.vp-doc h2 {
+  margin-top: 2.4rem;
+}
+
+@media (max-width: 800px) {
+  .ok-plans,
+  .ok-blog-card {
+    grid-template-columns: 1fr;
+  }
+
+  .ok-blog-card__media {
+    border-inline-end: 0;
+    border-block-end: 1px solid var(--ok-line);
+  }
+}
+
+@media (max-width: 640px) {
+  .ok-hero {
+    min-height: 0;
+  }
+
+  .ok-platform-tile {
+    min-width: 5.4rem;
+    min-height: 5.6rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ok-home-band[data-ok-reveal] .ok-home-section__title,
+  .ok-home-band[data-ok-reveal] .ok-platform-tile,
+  .ok-home-band[data-ok-reveal] .ok-cta-card,
+  .ok-showcase[data-ok-reveal] .ok-showcase__copy,
+  .ok-showcase[data-ok-reveal] .ok-showcase__media {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+}

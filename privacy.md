@@ -1,3 +1,8 @@
+---
+title: Privacy policy and data handling
+description: "OpenKey privacy policy: zero-knowledge vault encryption, what the optional sync server can see, and how OpenSelfHosting handles product data."
+---
+
 # Privacy Policy
 
 **Last updated:** 6 August 2026  

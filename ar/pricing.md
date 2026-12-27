@@ -8,6 +8,8 @@
 
 ذات صلة: [استخدام التطبيق](/ar/guide/app) · [شرح OpenKey Pro](/ar/blog/openkey-pro) · [التنزيل](/ar/guide/download) · [الشروط](/ar/terms)
 
+<PricingPlans />
+
 ## الخطط
 
 | الخطة | الفوترة | ملاحظات |

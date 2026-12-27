@@ -2,7 +2,8 @@
 layout: page
 sidebar: false
 aside: false
-title: OpenKey
+title: Self-hosted password manager
+description: OpenKey is a self-hosted, end-to-end encrypted password manager. Vault data is encrypted on your device, and the optional sync server stores ciphertext only.
 ---
 
 <div class="ok-home">

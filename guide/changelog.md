@@ -1,3 +1,8 @@
+---
+title: Changelog and release notes
+description: "OpenKey release notes: free vault features, Pro Nearby and sharing, and version history for the app, server, extension, CLI, and docs."
+---
+
 # Changelog
 
 Release notes for OpenKey. Official **app** version is the GitHub Release tag on [OpenSelfHosting/OpenKey](https://github.com/OpenSelfHosting/OpenKey/releases). The app source is public under MIT. Related packages version independently; docs version tracks this site.

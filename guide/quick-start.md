@@ -1,3 +1,8 @@
+---
+title: Quick start setup guide
+description: Install OpenKey, run the optional sync server, and connect the app, browser extension, or CLI. A personal vault also works offline with no server.
+---
+
 # Quick start
 
 Install a client from [Download](./download), run the sync server, then connect the app, the [extension](./extension), or the CLI.

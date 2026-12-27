@@ -1,3 +1,8 @@
+---
+title: Security model and encryption
+description: "How OpenKey keeps the server from reading your vault: Argon2id key derivation, auth hashes, and AES-256-GCM ciphertext stored without plaintext keys."
+---
+
 # Security
 
 OpenKey is designed so the server cannot read your vault.

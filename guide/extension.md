@@ -1,3 +1,8 @@
+---
+title: Browser extension and autofill
+description: Install the OpenKey browser extension for Chrome, Firefox, Edge, and Brave. Autofill logins and passkeys from a self-hosted server or the desktop app.
+---
+
 # Browser extension
 
 MV3 extension for **Chrome**, **Edge**, **Brave**, **Vivaldi**, **LibreWolf**, and **Firefox**. It can unlock against your [self-hosted server](./server) (standalone) or fill through the unlocked **desktop app** (native messaging).

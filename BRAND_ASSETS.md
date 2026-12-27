@@ -1,3 +1,9 @@
+---
+title: Brand assets
+description: Attribution record for third-party store marks used on the OpenKey site. These trademarks are not covered by the repository MIT license.
+sitemap: false
+---
+
 # Brand assets
 
 Third-party marks that ship in `public/icons/`.

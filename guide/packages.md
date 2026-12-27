@@ -1,3 +1,8 @@
+---
+title: Open-source packages and licenses
+description: "OpenKey open-source packages: Flutter app, protocol spec, sync server, browser extension, CLI, and documentation, with licenses and repository links."
+---
+
 # Packages
 
 Install the official app from [Download](./download), or build it from the public [MIT-licensed Flutter source](https://github.com/OpenSelfHosting/OpenKey). The app, protocol specification, server, browser extension, CLI, and this documentation site are open source; their repositories publish the applicable license. Day-to-day usage: [Using the app](./app). Browser setup: [Browser extension](./extension).

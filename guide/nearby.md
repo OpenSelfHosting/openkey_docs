@@ -1,3 +1,8 @@
+---
+title: Nearby LAN sync without a server
+description: OpenKey Pro Nearby syncs a vault across devices on local Wi-Fi without a server. Pair devices, copy a vault at setup, or link vaults for LAN sync.
+---
+
 # Nearby LAN sync
 
 **OpenKey Pro** can sync the same vault across devices on your local Wi‑Fi **without a self-hosted server**. Ciphertext moves over a paired LAN session; the vault key is shared only after you explicitly **Link vault**. On a **new device**, you can also **copy** an existing vault over Nearby during first-run setup (vault clone) — still peer-to-peer, never through the sync API.

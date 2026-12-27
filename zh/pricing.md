@@ -8,6 +8,8 @@ OpenKey 官方应用以 MIT 许可证开源；请查看[源代码](https://githu
 
 相关：[使用应用](/zh/guide/app#free-vs-openkey-pro) · [OpenKey Pro 说明](/zh/blog/openkey-pro) · [下载](/zh/guide/download) · [服务条款](/zh/terms)
 
+<PricingPlans />
+
 ## 计划
 
 | 计划 | 计费 | 说明 |

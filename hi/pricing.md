@@ -8,6 +8,8 @@ Store prices Apple / Google / Microsoft billing में region के अन�
 
 संबंधित: [ऐप का उपयोग](/hi/guide/app#free-vs-openkey-pro) · [OpenKey Pro explained](/hi/blog/openkey-pro) · [Download](/hi/guide/download) · [शर्तें](/hi/terms)
 
+<PricingPlans />
+
 ## Plans
 
 | Plan | Billing | Notes |

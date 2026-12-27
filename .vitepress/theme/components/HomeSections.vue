@@ -61,7 +61,7 @@ const copyByLocale: Record<string, HomeCopy> = {
       {
         id: 'save',
         title: 'Save Your Passwords',
-        body: 'Keep all your accounts, logins and important information in one save place',
+        body: 'Keep all your accounts, logins and important information in one safe place',
       },
       {
         id: 'generate',
@@ -547,12 +547,13 @@ const root = useHomeRevealRoot()
             <img
               class="ok-platform-tile__icon"
               :src="platform.src"
-              :alt="platform.label"
+              alt=""
               width="56"
               height="56"
               loading="lazy"
               decoding="async"
             />
+            <span class="ok-platform-tile__label">{{ platform.label }}</span>
           </li>
         </ul>
       </div>

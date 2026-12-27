@@ -2,7 +2,8 @@
 layout: page
 sidebar: false
 aside: false
-title: OpenKey
+title: 自托管密码管理器
+description: OpenKey 是自托管、端到端加密的密码管理器。保险库数据在你的设备上加密，可选的同步服务器只存储密文，主密码不会离开客户端。
 ---
 
 <div class="ok-home">

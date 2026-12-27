@@ -8,6 +8,8 @@ Les prix du magasin sont fixés par région dans la facturation Apple / Google /
 
 Voir aussi : [Utiliser l’application](/fr/guide/app#free-vs-openkey-pro) · [OpenKey Pro expliqué](/fr/blog/openkey-pro) · [Télécharger](/fr/guide/download) · [Conditions](/fr/terms)
 
+<PricingPlans />
+
 ## Offres
 
 | Offre | Facturation | Notes |

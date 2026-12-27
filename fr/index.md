@@ -2,7 +2,8 @@
 layout: page
 sidebar: false
 aside: false
-title: OpenKey
+title: Gestionnaire de mots de passe auto-hébergé
+description: OpenKey est un gestionnaire de mots de passe auto-hébergé et chiffré de bout en bout. Le coffre est chiffré sur l’appareil ; le serveur optionnel ne stocke que du texte chiffré.
 ---
 
 <div class="ok-home">

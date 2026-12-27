@@ -1,3 +1,8 @@
+---
+title: Terms of service and license
+description: OpenKey terms of service for the app and official packages published by OpenSelfHosting, including acceptable use and license terms.
+---
+
 # Terms of Service
 
 **Last updated:** 27 October 2026<br>

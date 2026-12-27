@@ -8,6 +8,8 @@ Os preços da loja são definidos por região na cobrança da Apple / Google / M
 
 Relacionado: [Usar o app](/pt/guide/app#grátis-vs-openkey-pro) · [OpenKey Pro explicado](/pt/blog/openkey-pro) · [Download](/pt/guide/download) · [Termos](/pt/terms)
 
+<PricingPlans />
+
 ## Planos
 
 | Plano | Cobrança | Notas |

@@ -7,7 +7,7 @@ export const RELEASE_SOURCE_REPO = "OpenSelfHosting/OpenKey" as const
 export const RELEASE_SYNC = {
   tag: "1.0.6+14",
   publishedAt: "2026-10-03T13:16:35Z",
-  syncedAt: "2026-10-04T01:40:06.639Z",
+  syncedAt: "2026-12-27T12:22:41.308Z",
 } as const
 
 /** Variant id → browser_download_url from the latest GitHub Release on OpenKey. */

@@ -1,5 +1,11 @@
 import { defineConfig, type DefaultTheme, type LocaleSpecificConfig } from 'vitepress'
 import { blogPosts } from './blogPosts'
+import {
+  descriptionFromFile,
+  seoHead,
+  sitemapLinksForUrl,
+  SITE_ORIGIN,
+} from './seo'
 
 type GuideLabels = {
   guide: string
@@ -158,7 +164,6 @@ function localeConfig(ui: LocaleUi): LocaleSpecificConfig<DefaultTheme.Config> &
     dir: ui.dir,
     description: ui.description,
     head: [
-      ['meta', { property: 'og:description', content: ui.description }],
       ['meta', { property: 'og:locale', content: ui.lang === 'en' ? 'en_US' : ui.lang }],
     ],
     themeConfig: {
@@ -556,17 +561,28 @@ export default defineConfig({
   cleanUrls: true,
   lastUpdated: true,
   sitemap: {
-    hostname: 'https://openkey.openselfhosting.com',
+    hostname: SITE_ORIGIN,
+    transformItems(items) {
+      return items
+        .filter((item) => {
+          const path = item.url.replace(SITE_ORIGIN, '').replace(/^\//, '')
+          return path !== 'BRAND_ASSETS' && !path.includes('guide/download/thanks')
+        })
+        .map((item) => {
+          const absolute = item.url.startsWith('http') ? item.url : `${SITE_ORIGIN}${item.url.startsWith('/') ? item.url : `/${item.url}`}`
+          return {
+            ...item,
+            links: sitemapLinksForUrl(absolute),
+          }
+        })
+    },
   },
   ignoreDeadLinks: [
     /^https?:\/\/localhost/,
   ],
-  srcExclude: ['README.md', 'SECURITY.md'],
+  srcExclude: ['README.md', 'SECURITY.md', 'openkey.openselfhosting.com-audit/**'],
 
   head: [
-    ['meta', { property: 'og:title', content: 'OpenKey' }],
-    ['meta', { property: 'og:description', content: 'Self-hosted, end-to-end encrypted password manager. Ciphertext only on the server.' }],
-    ['meta', { property: 'og:url', content: 'https://openkey.openselfhosting.com' }],
     ['meta', { property: 'og:image', content: 'https://openkey.openselfhosting.com/openkey-og.png' }],
     ['meta', { property: 'og:image:width', content: '1514' }],
     ['meta', { property: 'og:image:height', content: '768' }],
@@ -622,27 +638,15 @@ export default defineConfig({
     ]),
   ),
 
-  // Blog posts carry a `cover` in frontmatter; use it (and the post's own
-  // title/description) for social cards instead of the site-wide defaults.
-  transformHead({ pageData }) {
-    const fm = pageData?.frontmatter
-    if (!fm?.cover) return []
-    const title = String(fm.title ?? '')
-    const description = String(fm.description ?? '')
-    const image = `https://openkey.openselfhosting.com${String(fm.cover)}`
-    const date = fm.date instanceof Date ? fm.date.toISOString().slice(0, 10) : String(fm.date ?? '').slice(0, 10)
-    return [
-      ['meta', { property: 'og:type', content: 'article' }],
-      ['meta', { property: 'og:title', content: title }],
-      ['meta', { property: 'og:description', content: description }],
-      ['meta', { property: 'og:image', content: image }],
-      ['meta', { property: 'og:image:width', content: '1440' }],
-      ['meta', { property: 'og:image:height', content: '770' }],
-      ...(date ? [['meta', { property: 'article:published_time', content: date }]] : []),
-      ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-      ['meta', { name: 'twitter:title', content: title }],
-      ['meta', { name: 'twitter:description', content: description }],
-      ['meta', { name: 'twitter:image', content: image }],
-    ] as any
+  async transformPageData(pageData) {
+    if (pageData.frontmatter?.description) return
+    const derived = await descriptionFromFile(pageData.filePath)
+    if (!derived) return
+    pageData.description = derived
+    pageData.frontmatter = { ...pageData.frontmatter, description: derived }
+  },
+
+  transformHead(ctx) {
+    return seoHead(ctx)
   },
 })

@@ -8,6 +8,8 @@
 
 См. также: [Использование приложения](/ru/guide/app#бесплатно-и-openkey-pro) · [OpenKey Pro](/ru/blog/openkey-pro) · [Загрузка](/ru/guide/download) · [Условия](/ru/terms)
 
+<PricingPlans />
+
 ## Планы
 
 | План | Оплата | Примечания |

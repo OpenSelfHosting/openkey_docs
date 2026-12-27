@@ -1,3 +1,8 @@
+---
+title: Using the app on every platform
+description: Use the OpenKey app on Android, iOS, macOS, Linux, and Windows. The vault stays encrypted on the device; a self-hosted server is optional for sync.
+---
+
 # Using the app
 
 OpenKey is the open-source mobile and desktop client for Android, iOS, macOS, Linux, and Windows. Its Flutter source is available under the MIT License in [OpenSelfHosting/OpenKey](https://github.com/OpenSelfHosting/OpenKey); see the [README](https://github.com/OpenSelfHosting/OpenKey#build-from-source) to build it. Core vault features are free; OpenKey Pro unlocks extras. Your vault lives encrypted on the device; a self-hosted [server](./server) is optional for sync. Install it from the official store or download channel for your platform.

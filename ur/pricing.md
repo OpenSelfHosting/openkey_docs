@@ -8,6 +8,8 @@ OpenKey کا official app MIT License کے تحت open source ہے؛ [source cod
 
 متعلقہ: [ایپ کا استعمال](/ur/guide/app#مفت-بمقابلہ-openkey-pro) · [OpenKey Pro کی وضاحت](/ur/blog/openkey-pro) · [ڈاؤن لوڈ](/ur/guide/download) · [شرائط](/ur/terms)
 
+<PricingPlans />
+
 ## منصوبے
 
 | منصوبہ | بلنگ | نوٹس |

@@ -1,3 +1,8 @@
+---
+title: CLI for developer secrets
+description: Use the OpenKey CLI to generate passwords and manage developer secrets. It works offline, with the desktop app bridge, or with a self-hosted server.
+---
+
 # CLI
 
 The OpenKey CLI (`openkey`) is a command-line interface for developers who keep secrets, API tokens, SSH keys, and `.env` material in an OpenKey vault. It can operate **fully offline** for password generation, talk to an **unlocked OpenKey desktop app** over a local native bridge, and optionally authenticate to a **self-hosted sync server** for ciphertext pull and a short-lived CLI session.

@@ -6,7 +6,9 @@ import HomeSections from './components/HomeSections.vue'
 import BlogList from './components/BlogList.vue'
 import DownloadPicker from './components/DownloadPicker.vue'
 import DownloadThanks from './components/DownloadThanks.vue'
+import PricingPlans from './components/PricingPlans.vue'
 import './custom.css'
+import './refine.css'
 
 export default {
   extends: DefaultTheme,
@@ -17,5 +19,6 @@ export default {
     app.component('BlogList', BlogList)
     app.component('DownloadPicker', DownloadPicker)
     app.component('DownloadThanks', DownloadThanks)
+    app.component('PricingPlans', PricingPlans)
   },
 } satisfies Theme

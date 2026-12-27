@@ -2,7 +2,8 @@
 layout: page
 sidebar: false
 aside: false
-title: OpenKey
+title: مدير كلمات مرور مستضاف ذاتياً
+description: OpenKey مدير كلمات مرور مستضاف ذاتياً ومشفّر من طرف إلى طرف. تُشفَّر بيانات الخزنة على جهازك، وخادم المزامنة الاختياري يخزّن النص المشفّر فقط.
 ---
 
 <div class="ok-home">

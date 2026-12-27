@@ -1,3 +1,8 @@
+---
+title: Pricing for Free and Pro
+description: OpenKey is free for a full encrypted vault. OpenKey Pro unlocks Nearby, sharing, attachments, and a custom icon, with a 14-day trial after setup.
+---
+
 # Pricing
 
 **OpenKey** is free for a full encrypted vault, including export and encrypted backups. **OpenKey Pro** unlocks Nearby, sharing, attachments, and a custom app icon. A 14-day Pro trial is available after the vault is in use.
@@ -7,6 +12,8 @@ The official OpenKey app is open source under the MIT License; review the [sourc
 Store prices are set per region in Apple / Google / Microsoft billing and shown in the app at purchase time. This page explains **what you get** and **how to buy** — not a fixed USD table (stores localize currency and tax).
 
 Related: [Using the app](/guide/app#free-vs-openkey-pro) · [OpenKey Pro explained](/blog/openkey-pro) · [Download](/guide/download) · [Terms](/terms)
+
+<PricingPlans />
 
 ## Plans
 

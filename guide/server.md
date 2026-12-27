@@ -1,3 +1,8 @@
+---
+title: Install the self-hosted sync server
+description: Install the optional OpenKey sync server with Docker or Python. The API stores ciphertext only and never receives your master password.
+---
+
 # Install the server
 
 OpenKey Server is an optional **zero-knowledge sync API**. It stores ciphertext only so you can sync vaults across your own devices. Master passwords and plaintext vault keys never leave the client.

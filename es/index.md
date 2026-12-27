@@ -2,7 +2,8 @@
 layout: page
 sidebar: false
 aside: false
-title: OpenKey
+title: Gestor de contraseñas autoalojado
+description: OpenKey es un gestor de contraseñas autoalojado y cifrado de extremo a extremo. La bóveda se cifra en tu dispositivo y el servidor opcional solo guarda texto cifrado.
 ---
 
 <div class="ok-home">

@@ -1,3 +1,8 @@
+---
+title: MCP server for AI clients
+description: Connect Cursor, Claude Code, or Codex to OpenKey MCP. Agents can save project secrets to your unlocked vault without reading stored secret values.
+---
+
 # MCP
 
 OpenKey MCP lets AI clients such as Cursor, Claude Code, and Codex store project secrets in your unlocked vault. It follows the same idea as 1Password Environments MCP: the agent can create Environments and save secrets, but OpenKey does **not** return stored secret values to the model.

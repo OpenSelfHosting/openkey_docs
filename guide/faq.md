@@ -1,3 +1,8 @@
+---
+title: FAQ and troubleshooting
+description: "OpenKey FAQ: master password recovery, server admin limits, Nearby troubleshooting, and other common setup questions for the self-hosted vault."
+---
+
 # FAQ & troubleshooting
 
 Short answers to common questions. Deeper background: [Security](./security), [Server setup](./server), [Using the app](./app), [Nearby](./nearby), [Browser extension](./extension), [CLI](./cli).

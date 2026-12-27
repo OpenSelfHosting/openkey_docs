@@ -2,7 +2,8 @@
 layout: page
 sidebar: false
 aside: false
-title: OpenKey
+title: Gerenciador de senhas auto-hospedado
+description: OpenKey é um gerenciador de senhas auto-hospedado e criptografado de ponta a ponta. O cofre é criptografado no dispositivo e o servidor opcional armazena apenas texto cifrado.
 ---
 
 <div class="ok-home">

@@ -1,3 +1,8 @@
+---
+title: Import and export passwords
+description: Import passwords into OpenKey from Bitwarden, Chrome, LastPass, KeePass, and 1Password, then keep encrypted backups of the vault you control.
+---
+
 # Import & export
 
 Move passwords between OpenKey and other managers, or take an encrypted full-vault backup. Path: **Settings → Data → Import & export** (and **Backup & Restore** for `.okbak`).

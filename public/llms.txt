@@ -1,0 +1,38 @@
+# OpenKey
+
+> OpenKey is a self-hosted, end-to-end encrypted password manager from OpenSelfHosting. Clients encrypt vault data on the device. The optional sync server stores ciphertext only.
+
+OpenKey runs on Android, iOS, macOS, Linux, and Windows. A personal vault works offline. Optional sync uses a server you host, or Nearby LAN pairing with OpenKey Pro. The official app source is MIT-licensed.
+
+## Product
+
+- [Home](https://openkey.openselfhosting.com/): Product overview and downloads
+- [Overview](https://openkey.openselfhosting.com/guide/overview): What OpenKey stores and how zero-knowledge sync works
+- [Security](https://openkey.openselfhosting.com/guide/security): Key derivation, auth hashes, and ciphertext-only storage
+- [Download](https://openkey.openselfhosting.com/guide/download): Official app builds and store listings
+- [Pricing](https://openkey.openselfhosting.com/pricing): Free vault features and OpenKey Pro
+
+## Setup
+
+- [Quick start](https://openkey.openselfhosting.com/guide/quick-start): Install a client and connect a server
+- [Server](https://openkey.openselfhosting.com/guide/server): Optional zero-knowledge sync API
+- [App](https://openkey.openselfhosting.com/guide/app): Mobile and desktop client
+- [Browser extension](https://openkey.openselfhosting.com/guide/extension): Autofill and passkeys
+- [CLI](https://openkey.openselfhosting.com/guide/cli): Developer secrets and password generation
+- [MCP](https://openkey.openselfhosting.com/guide/mcp): AI clients that can save secrets without reading stored values
+
+## Guides
+
+- [Nearby](https://openkey.openselfhosting.com/guide/nearby): LAN sync without a server
+- [Sharing](https://openkey.openselfhosting.com/guide/sharing): Item shares and organizations
+- [Import and export](https://openkey.openselfhosting.com/guide/import-export): Move passwords and keep backups
+- [FAQ](https://openkey.openselfhosting.com/guide/faq): Recovery, admin limits, and troubleshooting
+- [Blog](https://openkey.openselfhosting.com/blog/): Password manager explainers and migration guides
+
+## Project
+
+- [GitHub organization](https://github.com/OpenSelfHosting)
+- [OpenKey app source](https://github.com/OpenSelfHosting/OpenKey)
+- [Company](https://openselfhosting.com)
+- Contact: openkey@openselfhosting.com
+- Security: security@openselfhosting.com

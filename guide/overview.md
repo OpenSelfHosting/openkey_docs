@@ -1,3 +1,8 @@
+---
+title: Self-hosted password manager overview
+description: OpenKey is a self-hosted, end-to-end encrypted password manager. Clients encrypt vault data on the device, and the optional sync server stores ciphertext only.
+---
+
 # Overview
 
 OpenKey is a **self-hosted, end-to-end encrypted password manager**. Clients encrypt vault data before it leaves the device. The optional sync server stores **ciphertext only** — master passwords and plaintext vault keys never leave the client.

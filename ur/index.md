@@ -2,7 +2,8 @@
 layout: page
 sidebar: false
 aside: false
-title: OpenKey
+title: سیلف ہوسٹڈ پاس ورڈ مینیجر
+description: OpenKey ایک سیلف ہوسٹڈ، اینڈ ٹو اینڈ خفیہ کردہ پاس ورڈ مینیجر ہے۔ والٹ ڈیٹا آپ کے آلے پر خفیہ ہوتا ہے اور اختیاری سنک سرور صرف سائفر ٹیکسٹ رکھتا ہے۔
 ---
 
 <div class="ok-home">

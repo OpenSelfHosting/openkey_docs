@@ -8,6 +8,8 @@ Los precios de la tienda se fijan por región en la facturación de Apple / Goog
 
 Relacionado: [Usar la app](/es/guide/app#free-vs-openkey-pro) · [OpenKey Pro explicado](/es/blog/openkey-pro) · [Descargar](/es/guide/download) · [Términos](/es/terms)
 
+<PricingPlans />
+
 ## Planes
 
 | Plan | Facturación | Notas |

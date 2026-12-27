@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://openkey.openselfhosting.com/sitemap.xml
+
+# Optional machine-readable index for AI crawlers and agents.
+# https://openkey.openselfhosting.com/llms.txt

@@ -1,5 +1,6 @@
 ---
-title: Download & install
+title: Download and install the app
+description: Download OpenKey for Android, iOS, Windows, macOS, and Linux. Get store listings, GitHub Releases, and the official MIT-licensed app builds.
 ---
 
 <DownloadPicker layout="page" />

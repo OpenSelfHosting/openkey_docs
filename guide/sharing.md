@@ -1,3 +1,8 @@
+---
+title: Sharing and organizations
+description: Share OpenKey items and organizations on the same self-hosted server. OpenKey Pro wraps keys for recipients; the server stores ciphertext only.
+---
+
 # Sharing & organizations
 
 Share individual items or work in **organizations** with other OpenKey users on the **same self-hosted server**. Everything the server stores for orgs and shares stays **ciphertext** — clients wrap keys for recipients; the API never decrypts names or payloads.
